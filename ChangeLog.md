@@ -1,6 +1,6 @@
 ### jPOS-EE 2.0.9-SNAPSHOT
 * Move baseline to Java 1.8 [bb6d006](https://github.com/jpos/jPOS-EE/commit/bb6d006)
 * UserManager defaults to `VERSION.ONE (PBKDF2WithHmacSHA256)` hash; please note this requires an `ALTER TABLE eeuser` as the `password` column is now called `passwordHash` [d943fc9](https://github.com/jpos/jPOS-EE/commit/d943fc9)
-
+* Update Jodatime to 2.8 [565c729a](https://github.com/jpos/jPOS-EE/commit/565c729adda44f5b8ed131e8f22cd00d9e6be302)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
