@@ -4,5 +4,7 @@
 * Update Jodatime to 2.8 [565c729a](https://github.com/jpos/jPOS-EE/commit/565c729adda44f5b8ed131e8f22cd00d9e6be302)
 * Migrated rspace module from old jPOS-EE repo [eeabc135](https://github.com/jpos/jPOS-EE/commit/eeabc1354ec5864e0f1a405966aaa852e0f0b4e2)
 * Upgrade to Hibernate 4.3.10.Final [f6d127e6](https://github.com/jpos/jPOS-EE/commit/f6d127e604c778260d863611362b8570daa1808f)
+* Added `testbed` module [b5177f6](https://github.com/jpos/jPOS-EE/commit/b5177f6)
+* Added DB.exec and DB.execWithTransaction [a5a60d5](https://github.com/jpos/jPOS-EE/commit/a5a60d5)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
