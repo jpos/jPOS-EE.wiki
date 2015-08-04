@@ -9,6 +9,8 @@
 * Added testbed module [aa282d8](https://github.com/jpos/jPOS-EE/commit/aa282d8)
 * Added BeanDiff [b5d8a92](https://github.com/jpos/jPOS-EE/commit/b5d8a92)
 * Added eerest module [8f04653](https://github.com/jpos/jPOS-EE/commit/8f04653)
+* Upgrade logback to 1.1.3 [469702c](https://github.com/jpos/jPOS-EE/commit/469702c)
 * Upgrade mysql-connector-java to 5.1.36 [980fa1e](https://github.com/jpos/jPOS-EE/commit/980fa1e)
+* User and Consumer, added start and end date [681af75](https://github.com/jpos/jPOS-EE/commit/681af75)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
