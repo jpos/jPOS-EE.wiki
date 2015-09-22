@@ -13,5 +13,6 @@
 * Upgrade mysql-connector-java to 5.1.36 [980fa1e](https://github.com/jpos/jPOS-EE/commit/980fa1e)
 * User and Consumer, added start and end date [681af75](https://github.com/jpos/jPOS-EE/commit/681af75)
 * Added FSDMsgX module [5a1ab03f](https://github.com/jpos/jPOS-EE/commit/5a1ab03f0007884366d8b501a9ff9b3b88d34460)
+* Add eager fetch profile to Revision.hbm [PR-28](https://github.com/jpos/jPOS-EE/pull/28)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
