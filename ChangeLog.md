@@ -17,6 +17,7 @@
 * Add miniGL.GLEntry tag related helper methods [efb7dd6](https://github.com/jpos/jPOS-EE/commit/efb7dd6)
 * Minor changes in BeanDiff (removed some warnings) [3a1b404](https://github.com/jpos/jPOS/commit/3a1b404)
 * Add `org.jpos.rest.RestAction` [3812991](https://github.com/jpos/jPOS-EE/commit/3812991)
+* TestRunner Use the header in the response instead of a null [PR-31](https://github.com/jpos/jPOS-EE/pull/31)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
 
