@@ -19,6 +19,7 @@
 * Add `org.jpos.rest.RestAction` [3812991](https://github.com/jpos/jPOS-EE/commit/3812991)
 * TestRunner Use the header in the response instead of a null [PR-31](https://github.com/jpos/jPOS-EE/pull/31)
 * Upgrade Hibernate to 4.3.11.Final [62f4215a](https://github.com/jpos/jPOS-EE/commit/62f4215af566e11b34abe06c40d9631ee0c0b928)
+* add createReverse(withTags, withoutTags) variant [579e1c2](https://github.com/jpos/jPOS-EE/commit/579e1c2)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
 
