@@ -21,6 +21,7 @@
 * Upgrade Hibernate to 4.3.11.Final [62f4215a](https://github.com/jpos/jPOS-EE/commit/62f4215af566e11b34abe06c40d9631ee0c0b928)
 * add createReverse(withTags, withoutTags) variant [579e1c2](https://github.com/jpos/jPOS-EE/commit/579e1c2)
 * Upgrade sshd-core to 0.14.0 [28aeb17](https://github.com/jpos/jPOS-EE/commit/28aeb17)
+* SSHD non interactive commands [7c60899](https://github.com/jpos/jPOS-EE/commit/7c60899)
 
 ### jPOS-EE 2.0.8 -- released 2015-02-28
 
