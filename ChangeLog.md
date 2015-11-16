@@ -1,7 +1,6 @@
 ### jPOS-EE 2.1.0-SNAPSHOT
 * Upgrade to Hibernate 5.0.2 (e64f52e...4787f7c)[https://github.com/jpos/jPOS-EE/compare/e64f52eda7b2...4787f7c3e41d]
 * Upgrade Gradle to 2.8
-* Upgrade to Hibernate 5.0.3 [ccfaec9](https://github.com/jpos/jPOS-EE/commit/ccfaec9)
 * dbsupport: Add CREATESSCHEMA CLI command [9f3a814](https://github.com/jpos/jPOS-EE/commit/9f3a814)
 * dbsupport: Added Tags usertype and converter [bb762a5](https://github.com/jpos/jPOS-EE/commit/bb762a5)
 
