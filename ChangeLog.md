@@ -3,6 +3,7 @@
 * Upgrade Gradle to 2.8
 * dbsupport: Add CREATESSCHEMA CLI command [9f3a814](https://github.com/jpos/jPOS-EE/commit/9f3a814)
 * dbsupport: Added Tags usertype and converter [bb762a5](https://github.com/jpos/jPOS-EE/commit/bb762a5)
+* Upgrade Jetty version to 9.2.14.v20151106 [1289e24](https://github.com/jpos/jPOS-EE/commit/1289e24)
 
 ### jPOS-EE 2.0.9-SNAPSHOT
 * Move baseline to Java 1.8 [bb6d006](https://github.com/jpos/jPOS-EE/commit/bb6d006)
