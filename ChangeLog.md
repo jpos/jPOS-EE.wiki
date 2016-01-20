@@ -6,6 +6,7 @@
 * Upgrade Jetty version to 9.2.14.v20151106 [1289e24](https://github.com/jpos/jPOS-EE/commit/1289e24)
 * Added DB.unwrap to dbsupport [7e6bc6f](https://github.com/jpos/jPOS-EE/commit/7e6bc6f)
 * Added ObjectNodeConverter & JsonType to allow JSON persistency [PR33](https://github.com/jpos/jPOS-EE/pull/33)
+* Added DebugDB participant [410e75b](https://github.com/jpos/jPOS-EE/commit/410e75b)
 
 ### jPOS-EE 2.0.9-SNAPSHOT
 * Move baseline to Java 1.8 [bb6d006](https://github.com/jpos/jPOS-EE/commit/bb6d006)
