@@ -1,6 +1,7 @@
 ### jPOS-EE 2.1.1-SNAPSHOT
 
 * Login/Password properties in User (no longer in eeuser_props) [34f6f43](https://github.com/jpos/jPOS-EE/commit/34f6f43a91699b93f73b37401eba306e7922b3a6) - warning, requires `ALTER TABLE`
+* Upgrade Hibernate to 5.0.5.Final [c755bf8](https://github.com/jpos/jPOS-EE/commit/c755bf8)
 
 ### jPOS-EE 2.1.0-SNAPSHOT
 * Upgrade to Hibernate 5.0.2 (e64f52e...4787f7c)[https://github.com/jpos/jPOS-EE/compare/e64f52eda7b2...4787f7c3e41d]
