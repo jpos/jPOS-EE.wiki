@@ -1,3 +1,8 @@
+### jPOS-EE 2.2.0 -- released 2016-04-20
+
+Starting with this version, we move to [Semantic Versioning](http://semver.org/).
+Stable releases will be available from now on in the [jPOS Maven Repo](http://jpos.org/maven).
+
 ### jPOS-EE 2.1.1-SNAPSHOT
 
 * Login/Password properties in User (no longer in eeuser_props) [34f6f43](https://github.com/jpos/jPOS-EE/commit/34f6f43a91699b93f73b37401eba306e7922b3a6) - warning, requires `ALTER TABLE`
