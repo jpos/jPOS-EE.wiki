@@ -1,3 +1,7 @@
+### jPOS-EE 2.2.1-SNAPSHOT
+
+* Upgrade to Hibernate 5.1.1.Final [7a68ba3](https://github.com/jpos/jPOS-EE/commit/7a68ba3)
+
 ### jPOS-EE 2.2.0 -- released 2016-04-20
 
 Starting with this version, we move to [Semantic Versioning](http://semver.org/).
