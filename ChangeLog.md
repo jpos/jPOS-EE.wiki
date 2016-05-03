@@ -2,6 +2,7 @@
 
 * Upgrade to Hibernate 5.1.1.Final [7a68ba3](https://github.com/jpos/jPOS-EE/commit/7a68ba3)
 * Use commons-lang on a per-module basis instead of core [ea109f3](https://github.com/jpos/jPOS-EE/commit/ea109f3)
+* Validate not null in TagsType replace [PR37](https://github.com/jpos/jPOS-EE/pull/37)
 
 ### jPOS-EE 2.2.0 -- released 2016-04-20
 
