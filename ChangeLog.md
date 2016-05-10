@@ -4,6 +4,7 @@
 * Use commons-lang on a per-module basis instead of core [ea109f3](https://github.com/jpos/jPOS-EE/commit/ea109f3)
 * Validate not null in TagsType replace [PR37](https://github.com/jpos/jPOS-EE/pull/37)
 * GLTransaction extends Cloneable [PR38](https://github.com/jpos/jPOS-EE/pull/38)
+* UserManager now updates passwordChanged and forcePasswordChange fields [f7f309](https://github.com/jpos/jPOS-EE/commit/f7f3097ae4a21c0816bda32ab2d03210c6a906b0)
 
 ### jPOS-EE 2.2.0 -- released 2016-04-20
 
