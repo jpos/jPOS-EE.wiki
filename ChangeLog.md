@@ -7,6 +7,7 @@
 * UserManager now updates passwordChanged and forcePasswordChange fields [f7f309](https://github.com/jpos/jPOS-EE/commit/f7f3097ae4a21c0816bda32ab2d03210c6a906b0)
 * Added `groovy` module [5d1d1d8](https://github.com/jpos/jPOS-EE/commit/5d1d1d8)
 * Added experimental GroovyParticipant [c597f0e](https://github.com/jpos/jPOS-EE/commit/c597f0e)
+* Updated dependencies (slf4j, logback, jetty, servlet-api, websocket, jetty, jackson) [50e4e55](https://github.com/jpos/jPOS-EE/commit/50e4e55)
 
 ### jPOS-EE 2.2.0 -- released 2016-04-20
 
