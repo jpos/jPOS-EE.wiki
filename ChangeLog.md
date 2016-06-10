@@ -8,6 +8,7 @@
 * Added `groovy` module [5d1d1d8](https://github.com/jpos/jPOS-EE/commit/5d1d1d8)
 * Added experimental GroovyParticipant [c597f0e](https://github.com/jpos/jPOS-EE/commit/c597f0e)
 * Updated dependencies (slf4j, logback, jetty, servlet-api, websocket, jetty, jackson) [50e4e55](https://github.com/jpos/jPOS-EE/commit/50e4e55)
+* Fixed race condition in MiniGL createBalanceCache [11d56e4c](https://github.com/jpos/jPOS-EE/commit/11d56e4c7190c672fb0aff2a2c8fe59771f6dd23)
 
 ### jPOS-EE 2.2.0 -- released 2016-04-20
 
