@@ -1,4 +1,8 @@
-### jPOS-EE 2.2.1-SNAPSHOT
+### jPOS-EE 2.2.2-SNAPSHOT
+
+* Upgrade to Hibernate 5.2.1.Final [1d24378a](https://github.com/jpos/jPOS-EE/commit/1d24378a9d1b5dac21a94046b0836b87e3ab1973)
+
+### jPOS-EE 2.2.1 -- released 2016-07-21
 
 * Upgrade to Hibernate 5.1.1.Final [7a68ba3](https://github.com/jpos/jPOS-EE/commit/7a68ba3)
 * Use commons-lang on a per-module basis instead of core [ea109f3](https://github.com/jpos/jPOS-EE/commit/ea109f3)
