@@ -1,6 +1,7 @@
 ### jPOS-EE 2.2.2-SNAPSHOT
 
 * Upgrade to Hibernate 5.2.1.Final [1d24378a](https://github.com/jpos/jPOS-EE/commit/1d24378a9d1b5dac21a94046b0836b87e3ab1973)
+* Temporarily disable automatic constraint creation in Account.hbm.xml [ca814302](https://github.com/jpos/jPOS-EE/commit/ca8143025f0aa58c75b6c9f84c3e994b9c06405e)
 
 ### jPOS-EE 2.2.1 -- released 2016-07-21
 
