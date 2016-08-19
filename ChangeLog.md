@@ -4,6 +4,7 @@
 * Temporarily disable automatic constraint creation in Account.hbm.xml [ca814302](https://github.com/jpos/jPOS-EE/commit/ca8143025f0aa58c75b6c9f84c3e994b9c06405e)
 * Hibernate `current_session_context_class` now defaults to `managed`, max c3p0 sessions 100 [aae0f19](https://github.com/jpos/jPOS-EE/commit/aae0f19)
 * miniGL: Added addTag method to GLTransaction and GLEntry [8f842a4](https://github.com/jpos/jPOS-EE/commit/8f842a4)
+* miniGL: Added hasTag [db5aee2](https://github.com/jpos/jPOS-EE/commit/db5aee2)
 
 ### jPOS-EE 2.2.1 -- released 2016-07-21
 
