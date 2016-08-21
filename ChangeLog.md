@@ -5,6 +5,7 @@
 * Hibernate `current_session_context_class` now defaults to `managed`, max c3p0 sessions 100 [aae0f19](https://github.com/jpos/jPOS-EE/commit/aae0f19)
 * miniGL: Added addTag method to GLTransaction and GLEntry [8f842a4](https://github.com/jpos/jPOS-EE/commit/8f842a4)
 * miniGL: Added hasTag [db5aee2](https://github.com/jpos/jPOS-EE/commit/db5aee2)
+* Use JPA annotations in sysconfig [23e2a18](https://github.com/jpos/jPOS-EE/commit/23e2a18)
 
 ### jPOS-EE 2.2.1 -- released 2016-07-21
 
