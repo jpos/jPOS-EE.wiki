@@ -6,6 +6,9 @@
 * miniGL: Added addTag method to GLTransaction and GLEntry [8f842a4](https://github.com/jpos/jPOS-EE/commit/8f842a4)
 * miniGL: Added hasTag [db5aee2](https://github.com/jpos/jPOS-EE/commit/db5aee2)
 * Use JPA annotations in sysconfig [23e2a18](https://github.com/jpos/jPOS-EE/commit/23e2a18)
+* Add `boolean running()` method to QuartzJobSupport
+* Started work on QI (Q2 user interface) [bf52f2](https://github.com/jpos/jPOS-EE/commit/bf52f2)
+
 
 ### jPOS-EE 2.2.1 -- released 2016-07-21
 
