@@ -1,5 +1,8 @@
 ### jPOS-EE 2.2.3-SNAPSHOT
 
+* remove stdout output from `DB.createSchema` [PR42](https://github.com/jpos/jPOS-EE/pull/42)
+* Added ADDUSER, RMUSER, ADDROLE, RMROLE, ADDSYSCONFIG, RMSYSCONFIG commands [19cd00f](https://github.com/jpos/jPOS-EE/commit/19cd00f)
+
 ### jPOS-EE 2.2.2 -- released 2016-08-23 (tagged v_2_2_2)[https://github.com/jpos/jPOS-EE/releases/tag/v2_2_2]
 
 * Upgrade to Hibernate 5.2.1.Final [1d24378a](https://github.com/jpos/jPOS-EE/commit/1d24378a9d1b5dac21a94046b0836b87e3ab1973)
