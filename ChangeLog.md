@@ -13,7 +13,7 @@
 * Use JPA annotations in sysconfig [23e2a18](https://github.com/jpos/jPOS-EE/commit/23e2a18)
 * Add `boolean running()` method to QuartzJobSupport
 * Started work on QI (Q2 user interface) [bf52f2](https://github.com/jpos/jPOS-EE/commit/bf52f2)
-
+* MiniGL reduce use of instanceof in Account class [263c272](https://github.com/jpos/jPOS-EE/commit/263c272)
 
 ### jPOS-EE 2.2.1 -- released 2016-07-21
 
