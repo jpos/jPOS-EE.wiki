@@ -1,7 +1,10 @@
-### jPOS-EE 2.2.3-SNAPSHOT
+### jPOS-EE 2.2.4-SNAPSHOT
+
+### jPOS-EE 2.2.3 -- released 
 
 * remove stdout output from `DB.createSchema` [PR42](https://github.com/jpos/jPOS-EE/pull/42)
 * Added ADDUSER, RMUSER, ADDROLE, RMROLE, ADDSYSCONFIG, RMSYSCONFIG commands [19cd00f](https://github.com/jpos/jPOS-EE/commit/19cd00f)
+* Upgrade jPOS to 2.0.10
 
 ### jPOS-EE 2.2.2 -- released 2016-08-23 (tagged v_2_2_2)[https://github.com/jpos/jPOS-EE/releases/tag/v2_2_2]
 
