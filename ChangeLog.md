@@ -1,4 +1,7 @@
 ### jPOS-EE 2.2.4-SNAPSHOT
+* Use jPOS 2.1.0
+* Upgrade Hibernate to 5.2.6.Final [bae14b7](https://github.com/jpos/jPOS-EE/commit/bae14b7)
+* Upgrade Vaadin to 7.7.6, Jetty to 9.2.19 [ffc5332](https://github.com/jpos/jPOS-EE/commit/ffc5332)
 
 ### jPOS-EE 2.2.3 -- released 
 
