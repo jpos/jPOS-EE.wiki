@@ -9,6 +9,7 @@
 * remove stdout output from `DB.createSchema` [PR42](https://github.com/jpos/jPOS-EE/pull/42)
 * Added ADDUSER, RMUSER, ADDROLE, RMROLE, ADDSYSCONFIG, RMSYSCONFIG commands [19cd00f](https://github.com/jpos/jPOS-EE/commit/19cd00f)
 * Upgrade jPOS to 2.0.10
+* Added 'binlog' module [ab87c69](https://github.com/jpos/jPOS-EE/commit/ab87c69)
 
 ### jPOS-EE 2.2.2 -- released 2016-08-23 (tagged v_2_2_2)[https://github.com/jpos/jPOS-EE/releases/tag/v2_2_2]
 
