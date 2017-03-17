@@ -3,6 +3,7 @@
 * Upgrade Hibernate to 5.2.6.Final [bae14b7](https://github.com/jpos/jPOS-EE/commit/bae14b7)
 * Upgrade Vaadin to 7.7.6, Jetty to 9.2.19 [ffc5332](https://github.com/jpos/jPOS-EE/commit/ffc5332)
 * Added contributed `DBInstantiator` [PR43](https://github.com/jpos/jPOS-EE/pull/43)
+* Adding module db-mssql for Microsoft SQL Server [PR46](https://github.com/jpos/jPOS-EE/pull/46)
 
 ### jPOS-EE 2.2.3 -- released 
 
