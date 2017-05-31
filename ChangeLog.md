@@ -1,4 +1,8 @@
-### jPOS-EE 2.2.4-SNAPSHOT
+### jPOS-EE 2.2.5-SNAPSHOT
+
+* SAFMonitor moved into its own `saf-monitor` module [9aab10d](https://github.com/jpos/jPOS-EE/commit/9aab10d)
+
+### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
 * Upgrade Hibernate to 5.2.6.Final [bae14b7](https://github.com/jpos/jPOS-EE/commit/bae14b7)
 * Upgrade Vaadin to 7.7.6, Jetty to 9.2.19 [ffc5332](https://github.com/jpos/jPOS-EE/commit/ffc5332)
