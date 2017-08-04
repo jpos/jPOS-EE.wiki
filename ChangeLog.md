@@ -3,6 +3,7 @@
 * SAFMonitor moved into its own `saf-monitor` module [9aab10d](https://github.com/jpos/jPOS-EE/commit/9aab10d)
 * New ManagerSupport class, with basic DB operations. SysConfigManager signature change on getAll method. [3ac9d32b](https://github.com/jpos/jPOS-EE/commit/3ac9d32bef6b7037d77633c3a80ba9c945a94cdb)
 * ReplicatedSpace handle expirable space listeners [92b5d371](https://github.com/jpos/jPOS-EE/commit/92b5d371)
+* Upgrade JGroups to 4.0.4.Final [58a2a041](https://github.com/jpos/jPOS-EE/commit/58a2a0412ec7939ffc15a00ad1bcbb67d27a1f27)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
