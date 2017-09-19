@@ -5,6 +5,7 @@
 * ReplicatedSpace handle expirable space listeners [92b5d371](https://github.com/jpos/jPOS-EE/commit/92b5d371)
 * Upgrade JGroups to 4.0.4.Final [58a2a041](https://github.com/jpos/jPOS-EE/commit/58a2a0412ec7939ffc15a00ad1bcbb67d27a1f27)
 * GroovyParticipant huge performance improvements [f56a1f62](https://github.com/jpos/jPOS-EE/commit/f56a1f62)
+* TagsConverter properly deal with empty tags [66ff3d2f](https://github.com/jpos/jPOS-EE/commit/66ff3d2f)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
