@@ -6,6 +6,9 @@
 * Upgrade JGroups to 4.0.4.Final [58a2a041](https://github.com/jpos/jPOS-EE/commit/58a2a0412ec7939ffc15a00ad1bcbb67d27a1f27)
 * GroovyParticipant huge performance improvements [f56a1f62](https://github.com/jpos/jPOS-EE/commit/f56a1f62)
 * TagsConverter properly deal with empty tags [66ff3d2f](https://github.com/jpos/jPOS-EE/commit/66ff3d2f)
+* Upgraded Jetty to 9.4.5.v20170502, Vaadin to 8.1.5 [da7f4e42](https://github.com/jpos/jPOS-EE/commit/da7f4e42)
+* Upgraded Gradle Vaadin Plugin to 1.2.4 [99e9838e](https://github.com/jpos/jPOS-EE/commit/99e9838e)
+* CREATESCHEMA now supports config modifier [78c36bff](https://github.com/jpos/jPOS-EE/commit/78c36bff)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
