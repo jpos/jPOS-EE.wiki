@@ -9,6 +9,7 @@
 * Upgraded Jetty to 9.4.5.v20170502, Vaadin to 8.1.5 [da7f4e42](https://github.com/jpos/jPOS-EE/commit/da7f4e42)
 * Upgraded Gradle Vaadin Plugin to 1.2.4 [99e9838e](https://github.com/jpos/jPOS-EE/commit/99e9838e)
 * CREATESCHEMA now supports config modifier [78c36bff](https://github.com/jpos/jPOS-EE/commit/78c36bff)
+* Added support for multiple session factories in DBInstantiator [PR54](https://github.com/jpos/jPOS-EE/pull/54)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
