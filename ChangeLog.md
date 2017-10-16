@@ -10,6 +10,7 @@
 * Upgraded Gradle Vaadin Plugin to 1.2.4 [99e9838e](https://github.com/jpos/jPOS-EE/commit/99e9838e)
 * CREATESCHEMA now supports config modifier [78c36bff](https://github.com/jpos/jPOS-EE/commit/78c36bff)
 * Added support for multiple session factories in DBInstantiator [PR54](https://github.com/jpos/jPOS-EE/pull/54)
+* Added cryptoservice module [f375b1b2](https://github.com/jpos/jPOS-EE/commit/f375b1b2)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
