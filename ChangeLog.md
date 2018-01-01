@@ -13,6 +13,7 @@
 * Added cryptoservice module [f375b1b2](https://github.com/jpos/jPOS-EE/commit/f375b1b2)
 * Added TxnId helper [79701edc](https://github.com/jpos/jPOS-EE/commit/79701edc)
 * Improved handling of headers in client simulator [536221cb](https://github.com/jpos/jPOS-EE/commit/536221cb)
+* Upgrade Vaadin to 8.2.0 [4948141f](https://github.com/jpos/jPOS-EE/commit/4948141f)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
