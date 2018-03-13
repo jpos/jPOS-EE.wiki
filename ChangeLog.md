@@ -16,6 +16,8 @@
 * Upgrade Vaadin to 8.2.0 [4948141f](https://github.com/jpos/jPOS-EE/commit/4948141f)
 * Avoid reusing Quartz default scheduler - issue #67 [9fb8ed99](https://github.com/jpos/jPOS-EE/commit/9fb8ed9979c23f058d917af187b422a1a2ca39fc)
 * ProtectDebugInfo now supports wipe-ISOMsg properties [8f994273](https://github.com/jpos/jPOS-EE/commit/8f99427303dfbb1f1ee5eaff1e5486ff0914e73a)
+* Fixed typo in `DBInstantiator.config-modifier` [6b1fe264](https://github.com/jpos/jPOS-EE/commit/6b1fe264)
+
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
