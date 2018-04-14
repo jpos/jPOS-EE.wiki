@@ -18,6 +18,7 @@
 * ProtectDebugInfo now supports wipe-ISOMsg properties [8f994273](https://github.com/jpos/jPOS-EE/commit/8f99427303dfbb1f1ee5eaff1e5486ff0914e73a)
 * Fixed typo in `DBInstantiator.config-modifier` [6b1fe264](https://github.com/jpos/jPOS-EE/commit/6b1fe264)
 * Upgrade Gradle to 4.6 [2d07beb9](https://github.com/jpos/jPOS-EE/commit/2d07beb9)
+* Use independent semaphores per config modifier in DB object [47e734f0](https://github.com/jpos/jPOS-EE/commit/47e734f0)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
