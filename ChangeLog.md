@@ -19,6 +19,8 @@
 * Fixed typo in `DBInstantiator.config-modifier` [6b1fe264](https://github.com/jpos/jPOS-EE/commit/6b1fe264)
 * Upgrade Gradle to 4.6 [2d07beb9](https://github.com/jpos/jPOS-EE/commit/2d07beb9)
 * Use independent semaphores per config modifier in DB object [47e734f0](https://github.com/jpos/jPOS-EE/commit/47e734f0)
+* Upgrade Jackson to 2.9.4 [225eb349](https://github.com/jpos/jPOS-EE/commit/225eb349)
+* Added QRest module [04ee96f5](https://github.com/jpos/jPOS-EE/commit/04ee96f5)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
