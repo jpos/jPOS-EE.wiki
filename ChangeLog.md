@@ -21,6 +21,7 @@
 * Use independent semaphores per config modifier in DB object [47e734f0](https://github.com/jpos/jPOS-EE/commit/47e734f0)
 * Upgrade Jackson to 2.9.4 [225eb349](https://github.com/jpos/jPOS-EE/commit/225eb349)
 * Added QRest module [04ee96f5](https://github.com/jpos/jPOS-EE/commit/04ee96f5)
+* Upgrade Hibernate to 5.2.17.Final [2b40033a](https://github.com/jpos/jPOS-EE/commit/2b40033a)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
