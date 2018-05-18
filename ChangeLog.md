@@ -23,6 +23,7 @@
 * Added QRest module [04ee96f5](https://github.com/jpos/jPOS-EE/commit/04ee96f5)
 * Upgrade Hibernate to 5.2.17.Final [2b40033a](https://github.com/jpos/jPOS-EE/commit/2b40033a)
 * added CryptoService lock/unlock [a36f269b](https://github.com/jpos/jPOS-EE/commit/a36f269b1b10e9f88267fed9a571be045c499c6e)
+* added CryptoServer module [bb1d58b7](https://github.com/jpos/jPOS-EE/commit/bb1d58b7)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
