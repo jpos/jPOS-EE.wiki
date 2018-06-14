@@ -25,6 +25,7 @@
 * added CryptoService lock/unlock [a36f269b](https://github.com/jpos/jPOS-EE/commit/a36f269b1b10e9f88267fed9a571be045c499c6e)
 * added CryptoServer module [bb1d58b7](https://github.com/jpos/jPOS-EE/commit/bb1d58b7)
 * Performance issue in minigl module getBalance() [issue #76](https://github.com/jpos/jPOS-EE/issues/76)
+* ManagerSupport renamed to DBManager with enhanced features [issue #77](https://github.com/jpos/jPOS-EE/issues/77)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
