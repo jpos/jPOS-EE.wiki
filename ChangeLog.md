@@ -29,6 +29,7 @@
 * Get accountdetail options [PR78](https://github.com/jpos/jPOS-EE/pull/78)
 * CryptoService now uses unlock Supplier<String> [facdf52b](https://github.com/jpos/jPOS-EE/commit/facdf52b)
 * Import now post transaction (honouring transaction rules) [232f82588f65...f0f4ff680f9c](https://github.com/jpos/jPOS-EE/compare/232f82588f65...f0f4ff680f9c)
+* Added miniGL CHKCACHE [99baa2f3](https://github.com/jpos/jPOS-EE/commit/99baa2f3)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
