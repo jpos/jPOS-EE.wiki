@@ -33,6 +33,7 @@
 * Upgrade JodaTime to 2.10 [c9b777d1](https://github.com/jpos/jPOS-EE/commit/c9b777d1)
 * Quartz Implement TriggerListener [PR82](https://github.com/jpos/jPOS-EE/pull/82)
 * QRestServer accepts 'content' property [5b3f7180](https://github.com/jpos/jPOS-EE/commit/5b3f7180)
+* Modify DBAction and DB.exec to use type inference [PR88](https://github.com/jpos/jPOS-EE/pull/84)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
