@@ -35,6 +35,7 @@
 * QRestServer accepts 'content' property [5b3f7180](https://github.com/jpos/jPOS-EE/commit/5b3f7180)
 * Modify DBAction and DB.exec to use type inference [PR88](https://github.com/jpos/jPOS-EE/pull/84)
 * Added QRest ValidateParam and ResultCode [90a8a457](https://github.com/jpos/jPOS-EE/commit/90a8a457)
+* Added iso over http support [PR86](https://github.com/jpos/jPOS-EE/pull/86)
 
 ### jPOS-EE 2.2.4 -- released 2017-05-27
 * Use jPOS 2.1.0
