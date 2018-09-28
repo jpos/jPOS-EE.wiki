@@ -1,5 +1,7 @@
 ### jPOS-EE 2.2.6-SNAPSHOT
-#
+
+* Larger detail in GLTransaction and GLEntry [2d128b20](https://github.com/jpos/jPOS-EE/commit/2d128b20)
+
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
 * SAFMonitor moved into its own `saf-monitor` module [9aab10d](https://github.com/jpos/jPOS-EE/commit/9aab10d)
