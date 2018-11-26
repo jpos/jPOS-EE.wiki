@@ -5,6 +5,7 @@
 * Fix on ConsumersView to set roles when creating new consumer [PR88](https://github.com/jpos/jPOS-EE/pull/88)
 * Upgrade to Vaadin Gradle Plugin 1.4.1 [dca42911](https://github.com/jpos/jPOS-EE/commit/dca429117ff646e77b04dbf45d0fc589084510e5)
 * Upgrade to Hibernate 5.3.7.Final [4c76fc73](https://github.com/jpos/jPOS-EE/commit/4c76fc73)
+* Use Consumer.hash insteaed of Consumer.secureData to store secret [fe90fc92](https://github.com/jpos/jPOS-EE/commit/fe90fc92)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
