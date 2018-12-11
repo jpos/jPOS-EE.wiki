@@ -7,6 +7,7 @@
 * Upgrade to Hibernate 5.3.7.Final [4c76fc73](https://github.com/jpos/jPOS-EE/commit/4c76fc73)
 * Use Consumer.hash insteaed of Consumer.secureData to store secret [fe90fc92](https://github.com/jpos/jPOS-EE/commit/fe90fc92)
 * Multi-tenant support - realm roles [PR89](https://github.com/jpos/jPOS-EE/pull/89) - **WARNING:** requires database migration.
+* **Security**: Removed Vaadin7 dependencies [079a8d4](https://github.com/jpos/jPOS-EE/commit/079a8d429b983ae7fee6019c501b98e01ae11861) related to [CWE-502](https://cwe.mitre.org/data/definitions/502.html) - Deserialization of Untrusted Data
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
