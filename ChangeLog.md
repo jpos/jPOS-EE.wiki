@@ -10,6 +10,7 @@
 * **Security**: Removed Vaadin7 dependencies [079a8d4](https://github.com/jpos/jPOS-EE/commit/079a8d429b983ae7fee6019c501b98e01ae11861) related to [CWE-502](https://cwe.mitre.org/data/definitions/502.html) - Deserialization of Untrusted Data
 * QRest's ValidateParams now accepts type of param [PR90](https://github.com/jpos/jPOS-EE/pull/90)
 * Upgrade Jackson to 2.9.8 [db8ef91c](https://github.com/jpos/jPOS-EE/commit/db8ef91c)
+* Util.floor and Util.ceil with precision param [PR91](https://github.com/jpos/jPOS-EE/pull/91)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
