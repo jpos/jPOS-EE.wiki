@@ -11,6 +11,7 @@
 * QRest's ValidateParams now accepts type of param [PR90](https://github.com/jpos/jPOS-EE/pull/90)
 * Upgrade Jackson to 2.9.8 [db8ef91c](https://github.com/jpos/jPOS-EE/commit/db8ef91c)
 * Util.floor and Util.ceil with precision param [PR91](https://github.com/jpos/jPOS-EE/pull/91)
+* Fixed issue with Hibernate key-many-to-one schema generation [466d074a](https://github.com/jpos/jPOS-EE/commit/466d074a)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
