@@ -12,6 +12,7 @@
 * Upgrade Jackson to 2.9.8 [db8ef91c](https://github.com/jpos/jPOS-EE/commit/db8ef91c)
 * Util.floor and Util.ceil with precision param [PR91](https://github.com/jpos/jPOS-EE/pull/91)
 * Fixed issue with Hibernate key-many-to-one schema generation [466d074a](https://github.com/jpos/jPOS-EE/commit/466d074a)
+* Avoid reusing SecureRandom in CryptoService [#92)(https://github.com/jpos/jPOS-EE/issues/92)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
