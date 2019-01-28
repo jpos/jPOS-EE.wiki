@@ -15,6 +15,7 @@
 * Avoid reusing SecureRandom in CryptoService [#92)(https://github.com/jpos/jPOS-EE/issues/92)
 * New 'seqno' module [f7a9d9d3](https://github.com/jpos/jPOS-EE/commit/f7a9d9d3)
 * minigl: add Util.nextFloor(Date, int) [PR93](https://github.com/jpos/jPOS-EE/pull/93)
+* Add route support at qrest's server level [405dae71](https://github.com/jpos/jPOS-EE/commit/405dae71)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
