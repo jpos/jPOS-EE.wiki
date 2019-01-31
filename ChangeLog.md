@@ -16,6 +16,7 @@
 * New 'seqno' module [f7a9d9d3](https://github.com/jpos/jPOS-EE/commit/f7a9d9d3)
 * minigl: add Util.nextFloor(Date, int) [PR93](https://github.com/jpos/jPOS-EE/pull/93)
 * Add route support at qrest's server level [405dae71](https://github.com/jpos/jPOS-EE/commit/405dae71)
+* Upgrade to JGropups 4.0.16.Final [52842f45](https://github.com/jpos/jPOS-EE/commit/52842f45)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
