@@ -18,6 +18,7 @@
 * Add route support at qrest's server level [405dae71](https://github.com/jpos/jPOS-EE/commit/405dae71)
 * Upgrade to JGropups 4.0.16.Final [52842f45](https://github.com/jpos/jPOS-EE/commit/52842f45)
 * Added QI MarkdownView [1a8b27d7](https://github.com/jpos/jPOS-EE/commit/1a8b27d7b60a4d634ca14d341b23276d0f0766e3)
+* Upgrade Hibernate to 5.3.8.Final [04a59bfa](https://github.com/jpos/jPOS-EE/commit/04a59bfa)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
