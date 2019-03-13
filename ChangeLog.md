@@ -19,6 +19,13 @@
 * Upgrade to JGropups 4.0.16.Final [52842f45](https://github.com/jpos/jPOS-EE/commit/52842f45)
 * Added QI MarkdownView [1a8b27d7](https://github.com/jpos/jPOS-EE/commit/1a8b27d7b60a4d634ca14d341b23276d0f0766e3)
 * Upgrade Hibernate to 5.3.8.Final [04a59bfa](https://github.com/jpos/jPOS-EE/commit/04a59bfa)
+* [b905666f](https://github.com/jpos/jPOS-EE/commit/b905666ff)
+* Improved ProtectDebugInfo performance and error checking [b905666f](https://github.com/jpos/jPOS-EE/commit/b905666ff)
+* Upgrade MySQL JDBC driver to 8.0.15 [ef59f9b9](https://github.com/jpos/jPOS-EE/commit/ef59f9b990)
+* Upgrade logback to 1.2.3 [274d5d28](https://github.com/jpos/jPOS-EE/commit/274d5d284)
+* Upgrade Hibernate to 5.4.1.Final, c3p0 to 0.9.5.3 [df59ec4d](https://github.com/jpos/jPOS-EE/commit/df59ec4d411623a0fe4252e487a1ffbd949be8bc)
+* Upgrade Jetty to 9.4.15.v20190215 [938ee4fc](https://github.com/jpos/jPOS-EE/commit/938ee4fcd4)
+* Upgrade Json Schema Validator and Guava [88169042](https://github.com/jpos/jPOS-EE/commit/88169042e84)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
