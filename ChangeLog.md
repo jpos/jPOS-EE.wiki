@@ -26,6 +26,7 @@
 * Upgrade Hibernate to 5.4.1.Final, c3p0 to 0.9.5.3 [df59ec4d](https://github.com/jpos/jPOS-EE/commit/df59ec4d411623a0fe4252e487a1ffbd949be8bc)
 * Upgrade Jetty to 9.4.15.v20190215 [938ee4fc](https://github.com/jpos/jPOS-EE/commit/938ee4fcd4)
 * Upgrade Json Schema Validator and Guava [88169042](https://github.com/jpos/jPOS-EE/commit/88169042e84)
+* Add helper `DBManager.byId` method [PR96](https://github.com/jpos/jPOS-EE/pull/96)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
