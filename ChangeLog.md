@@ -27,6 +27,7 @@
 * Upgrade Jetty to 9.4.15.v20190215 [938ee4fc](https://github.com/jpos/jPOS-EE/commit/938ee4fcd4)
 * Upgrade Json Schema Validator and Guava [88169042](https://github.com/jpos/jPOS-EE/commit/88169042e84)
 * Add helper `DBManager.byId` method [PR96](https://github.com/jpos/jPOS-EE/pull/96)
+* Upgrade Gradle to 5.3 [de9cdabc](https://github.com/jpos/jPOS-EE/commit/de9cdabc)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
