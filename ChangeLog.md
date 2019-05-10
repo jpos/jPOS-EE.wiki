@@ -28,6 +28,7 @@
 * Upgrade Json Schema Validator and Guava [88169042](https://github.com/jpos/jPOS-EE/commit/88169042e84)
 * Add helper `DBManager.byId` method [PR96](https://github.com/jpos/jPOS-EE/pull/96)
 * Upgrade Gradle to 5.3 [de9cdabc](https://github.com/jpos/jPOS-EE/commit/de9cdabc)
+* Upgrade JodaTime to 2.10.2 [a41bc308](https://github.com/jpos/jPOS-EE/commit/a41bc308e317)
 
 ### jPOS-EE 2.2.5 - released 2018-09-19
 
