@@ -1,4 +1,6 @@
-### jPOS-EE 2.2.6-SNAPSHOT
+### jPOS-EE 2.2.7-SNAPSHOT
+
+### jPOS-EE 2.2.6 released 2019-06-16
 
 * Larger detail in GLTransaction and GLEntry [2d128b20](https://github.com/jpos/jPOS-EE/commit/2d128b20)
 * Upgrade to Vaadin 8.5.2 [dc2ad625](https://github.com/jpos/jPOS-EE/commit/dc2ad625)
