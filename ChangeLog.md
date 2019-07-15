@@ -1,5 +1,7 @@
 ### jPOS-EE 2.2.7-SNAPSHOT
 
+* Run tests against all recent Java versions and migrate tests to junit5 [PR108](https://github.com/jpos/jPOS-EE/pull/108)
+
 ### jPOS-EE 2.2.6 released 2019-06-16
 
 * Larger detail in GLTransaction and GLEntry [2d128b20](https://github.com/jpos/jPOS-EE/commit/2d128b20)
