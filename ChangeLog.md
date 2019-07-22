@@ -1,6 +1,7 @@
 ### jPOS-EE 2.2.7-SNAPSHOT
 
 * Run tests against all recent Java versions and migrate tests to junit5 [PR108](https://github.com/jpos/jPOS-EE/pull/108)
+* Add QRest Static and Dynamic content participants [80090d50](https://github.com/jpos/jPOS-EE/commit/80090d50)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
