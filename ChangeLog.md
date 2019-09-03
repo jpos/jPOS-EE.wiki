@@ -3,6 +3,8 @@
 * Run tests against all recent Java versions and migrate tests to junit5 [PR108](https://github.com/jpos/jPOS-EE/pull/108)
 * Add QRest Static and Dynamic content participants [80090d50](https://github.com/jpos/jPOS-EE/commit/80090d50)
 * QRest SendResponse Release request ByteBuf [6322db90](https://github.com/jpos/jPOS-EE/commit/6322db90)
+* Upgrade Jackson to 2.10.0.pr1 [e0b48543](https://github.com/jpos/jPOS-EE/commit/e0b48543)
+* Add CryptoServiceKeyStoreProvider[f5a9f74a](https://github.com/jpos/jPOS-EE/commit/f5a9f74a)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
