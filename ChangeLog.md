@@ -6,6 +6,7 @@
 * Upgrade Jackson to 2.10.0.pr1 [e0b48543](https://github.com/jpos/jPOS-EE/commit/e0b48543)
 * Add CryptoServiceKeyStoreProvider[f5a9f74a](https://github.com/jpos/jPOS-EE/commit/f5a9f74a)
 * Add DB.getDialect() method [ce5a893f](https://github.com/jpos/jPOS-EE/commit/ce5a893f)
+* Add miniGL native getBalance calculation [2851fbe9](https://github.com/jpos/jPOS-EE/commit/2851fbe9b11)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
