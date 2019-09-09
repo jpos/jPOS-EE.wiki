@@ -5,6 +5,7 @@
 * QRest SendResponse Release request ByteBuf [6322db90](https://github.com/jpos/jPOS-EE/commit/6322db90)
 * Upgrade Jackson to 2.10.0.pr1 [e0b48543](https://github.com/jpos/jPOS-EE/commit/e0b48543)
 * Add CryptoServiceKeyStoreProvider[f5a9f74a](https://github.com/jpos/jPOS-EE/commit/f5a9f74a)
+* Add DB.getDialect() method [ce5a893f](https://github.com/jpos/jPOS-EE/commit/ce5a893f)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
