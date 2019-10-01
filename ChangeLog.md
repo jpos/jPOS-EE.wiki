@@ -8,6 +8,7 @@
 * Add DB.getDialect() method [ce5a893f](https://github.com/jpos/jPOS-EE/commit/ce5a893f)
 * Add miniGL native getBalance calculation [2851fbe9](https://github.com/jpos/jPOS-EE/commit/2851fbe9b11)
 * Add flyWay module [2bee08b6](https://github.com/jpos/jPOS-EE/commit/2bee08b6)
+* Add Groovy group selector [PR111](https://github.com/jpos/jPOS-EE/pull/111)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
