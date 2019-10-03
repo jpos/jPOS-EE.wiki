@@ -9,6 +9,7 @@
 * Add miniGL native getBalance calculation [2851fbe9](https://github.com/jpos/jPOS-EE/commit/2851fbe9b11)
 * Add flyWay module [2bee08b6](https://github.com/jpos/jPOS-EE/commit/2bee08b6)
 * Add Groovy group selector [PR111](https://github.com/jpos/jPOS-EE/pull/111)
+* Upgrade Netty to 4.2.42.Final (fixes CVE-2019-16869) [e8f6a7ee](https://github.com/jpos/jPOS-EE/commit/e8f6a7ee)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
