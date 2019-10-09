@@ -12,7 +12,7 @@
 * Upgrade Netty to 4.2.42.Final (fixes CVE-2019-16869) [e8f6a7ee](https://github.com/jpos/jPOS-EE/commit/e8f6a7ee)
 * New PASSWD cli command, to change an eeuser's password [PR113](https://github.com/jpos/jPOS-EE/pull/113)
 * Updated dependencies [PR114](https://github.com/jpos/jPOS-EE/pull/114)
-
+* GroovyParticipant: Support [] syntax with generic objects for accessing Context entries in scripts [PR116](https://github.com/jpos/jPOS-EE/pull/116)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
