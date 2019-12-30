@@ -15,6 +15,7 @@
 * GroovyParticipant: Support [] syntax with generic objects for accessing Context entries in scripts [PR116](https://github.com/jpos/jPOS-EE/pull/116)
 * HttpQuery added BasicAuthentication support [3a148238](https://github.com/jpos/jPOS-EE/commit/3a148238)
 * Fix gradle deprecation warnings on Gradle 6. [PR122](https://github.com/jpos/jPOS-EE/pull/122)
+* GroovyParticipant: default NO_JOIN [PR127](https://github.com/jpos/jPOS-EE/pull/127)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
