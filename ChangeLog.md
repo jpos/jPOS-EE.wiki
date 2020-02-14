@@ -18,6 +18,7 @@
 * GroovyParticipant: default NO_JOIN [PR127](https://github.com/jpos/jPOS-EE/pull/127)
 * New method to get the JChannel initiated by ReplicatedSpace [PR129](https://github.com/jpos/jPOS-EE/pull/129)
 * MiniGL acct.children now lazy=true instead of lazy=extra [3de6c1d8](https://github.com/jpos/jPOS-EE/commit/3de6c1d8ae83dac7e43edf55940fa2f2340213a0)
+* `GLSession.addAccount` now defaults to 'fast' [b0b86ef1](https://github.com/jpos/jPOS-EE/commit/b0b86ef1)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
