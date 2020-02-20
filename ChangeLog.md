@@ -20,6 +20,7 @@
 * MiniGL acct.children now lazy=true instead of lazy=extra [3de6c1d8](https://github.com/jpos/jPOS-EE/commit/3de6c1d8ae83dac7e43edf55940fa2f2340213a0)
 * `GLSession.addAccount` now defaults to 'fast' [b0b86ef1](https://github.com/jpos/jPOS-EE/commit/b0b86ef1)
 * ProtectDebugInfo: Make wipe and protect iso paths [PR136](https://github.com/jpos/jPOS-EE/pull/136)
+* Add a new UserType to map jsonb columns [PR137](https://github.com/jpos/jPOS-EE/pull/137)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
