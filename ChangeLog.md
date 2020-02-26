@@ -22,6 +22,7 @@
 * ProtectDebugInfo: Make wipe and protect iso paths [PR136](https://github.com/jpos/jPOS-EE/pull/136)
 * Add a new UserType to map jsonb columns [PR137](https://github.com/jpos/jPOS-EE/pull/137)
 * GroovyParticipant now provides metamethod equivalents of Caller.info [PR138](https://github.com/jpos/jPOS-EE/pull/138)
+* Moved DateUtil from jposee-syslog to jpos core [PR141](https://github.com/jpos/jPOS-EE/pull/141)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
