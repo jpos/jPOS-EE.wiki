@@ -24,6 +24,7 @@
 * GroovyParticipant now provides metamethod equivalents of Caller.info [PR138](https://github.com/jpos/jPOS-EE/pull/138)
 * Moved DateUtil from jposee-syslog to jpos core [PR141](https://github.com/jpos/jPOS-EE/pull/141)
 * Honor hibernate.cfg.xml when provided [issue-135](https://github.com/jpos/jPOS-EE/issues/135)
+* Heartbeat method getDetail made protected so that derived classes can [PR142](https://github.com/jpos/jPOS-EE/pull/142)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
