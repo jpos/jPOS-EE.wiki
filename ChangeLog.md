@@ -26,6 +26,7 @@
 * Honor hibernate.cfg.xml when provided [issue-135](https://github.com/jpos/jPOS-EE/issues/135)
 * Heartbeat method getDetail made protected so that derived classes can [PR142](https://github.com/jpos/jPOS-EE/pull/142)
 * Upgrade Postgresql JDBC driver to 4.2.11 [72eda464](https://github.com/jpos/jPOS-EE/commit/72eda464)
+* Remove useless max-random-operations feature from CryptoService [PR147](https://github.com/jpos/jPOS-EE/pull/147)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
