@@ -27,6 +27,8 @@
 * Heartbeat method getDetail made protected so that derived classes can [PR142](https://github.com/jpos/jPOS-EE/pull/142)
 * Upgrade Postgresql JDBC driver to 4.2.11 [72eda464](https://github.com/jpos/jPOS-EE/commit/72eda464)
 * Remove useless max-random-operations feature from CryptoService [PR147](https://github.com/jpos/jPOS-EE/pull/147)
+* Upgrade Quartz to 3.2.2 (CVE-2019-13990) [91ea675c](https://github.com/jpos/jPOS-EE/commit/91ea675c)
+* add TxnId.toFile [525323bf](https://github.com/jpos/jPOS-EE/commit/525323bf)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
