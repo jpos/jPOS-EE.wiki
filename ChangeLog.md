@@ -31,6 +31,7 @@
 * add TxnId.toFile [525323bf](https://github.com/jpos/jPOS-EE/commit/525323bf)
 * MiniGL adds on-delete="cascade" to BalanceCache, Checkpoint and AccountLock [ea27be24](https://github.com/jpos/jPOS-EE/commit/ea27be24)
 * Add DBFilter functional interface [PR154](https://github.com/jpos/jPOS-EE/pull/154)
+* Adding redirect-strategy to HttpQuery [PR156](https://github.com/jpos/jPOS-EE/pull/156)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
