@@ -33,6 +33,7 @@
 * Add DBFilter functional interface [PR154](https://github.com/jpos/jPOS-EE/pull/154)
 * Adding redirect-strategy to HttpQuery [PR156](https://github.com/jpos/jPOS-EE/pull/156)
 * Added versions of createReverse able to preserve tags of entries [PR159](https://github.com/jpos/jPOS-EE/pull/159)
+* Refactor binlog to use AsynchronousFileChannel API [PR160](https://github.com/jpos/jPOS-EE/pull/160)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
