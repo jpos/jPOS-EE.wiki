@@ -34,6 +34,7 @@
 * Adding redirect-strategy to HttpQuery [PR156](https://github.com/jpos/jPOS-EE/pull/156)
 * Added versions of createReverse able to preserve tags of entries [PR159](https://github.com/jpos/jPOS-EE/pull/159)
 * Refactor binlog to use AsynchronousFileChannel API [PR160](https://github.com/jpos/jPOS-EE/pull/160)
+* Close participant db.close should be in a finally block [Issue-157](https://github.com/jpos/jPOS-EE/issues/157)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
