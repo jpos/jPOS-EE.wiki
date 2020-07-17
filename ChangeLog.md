@@ -37,6 +37,7 @@
 * Close participant db.close should be in a finally block [Issue-157](https://github.com/jpos/jPOS-EE/issues/157)
 * Added elastic search log integration [PR164](https://github.com/jpos/jPOS-EE/pull/164)
 * ProtectDebugInfo: allow wiping of TLVList items. [PR165](https://github.com/jpos/jPOS-EE/pull/165)
+* GroovyParticipant and GroovyRequestListener accept classpath config [PR166](https://github.com/jpos/jPOS-EE/pull/166)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
