@@ -38,6 +38,7 @@
 * Added elastic search log integration [PR164](https://github.com/jpos/jPOS-EE/pull/164)
 * ProtectDebugInfo: allow wiping of TLVList items. [PR165](https://github.com/jpos/jPOS-EE/pull/165)
 * GroovyParticipant and GroovyRequestListener accept classpath config [PR166](https://github.com/jpos/jPOS-EE/pull/166)
+* GLSession add abiity to force dialect [070ef06f](https://github.com/jpos/jPOS-EE/commit/070ef06fd2f91ba71d88145d3cfe26dc574fcbb2)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
