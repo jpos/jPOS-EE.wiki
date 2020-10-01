@@ -40,6 +40,7 @@
 * GroovyParticipant and GroovyRequestListener accept classpath config [PR166](https://github.com/jpos/jPOS-EE/pull/166)
 * GLSession add abiity to force dialect [070ef06f](https://github.com/jpos/jPOS-EE/commit/070ef06fd2f91ba71d88145d3cfe26dc574fcbb2)
 * Gives HttpQuery subclasses ability to customize HTTP client [PR182](https://github.com/jpos/jPOS-EE/pull/182)
+* minigl: Allow using embedded postgres in unit tests [PR180](https://github.com/jpos/jPOS-EE/pull/180)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
