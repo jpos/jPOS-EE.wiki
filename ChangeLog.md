@@ -41,6 +41,7 @@
 * GLSession add abiity to force dialect [070ef06f](https://github.com/jpos/jPOS-EE/commit/070ef06fd2f91ba71d88145d3cfe26dc574fcbb2)
 * Gives HttpQuery subclasses ability to customize HTTP client [PR182](https://github.com/jpos/jPOS-EE/pull/182)
 * minigl: Allow using embedded postgres in unit tests [PR180](https://github.com/jpos/jPOS-EE/pull/180)
+* Upgrade Hibernate to 5.4.22.Final [6c2b4e14](https://github.com/jpos/jPOS-EE/commit/6c2b4e14)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
