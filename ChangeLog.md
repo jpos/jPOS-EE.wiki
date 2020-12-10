@@ -44,6 +44,7 @@
 * Upgrade Hibernate to 5.4.22.Final [6c2b4e14](https://github.com/jpos/jPOS-EE/commit/6c2b4e14)
 * Optionally bypass certificate validation [PR189](https://github.com/jpos/jPOS-EE/pull/189)
 * Sort out compatibility issues with Microsoft SQL Server regarding max field lengths. [PR191](https://github.com/jpos/jPOS-EE/pull/191)
+* Add github workflow. [PR195](https://github.com/jpos/jPOS-EE/pull/195)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
