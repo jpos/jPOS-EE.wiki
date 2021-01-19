@@ -45,6 +45,7 @@
 * Optionally bypass certificate validation [PR189](https://github.com/jpos/jPOS-EE/pull/189)
 * Sort out compatibility issues with Microsoft SQL Server regarding max field lengths. [PR191](https://github.com/jpos/jPOS-EE/pull/191)
 * Add github workflow. [PR195](https://github.com/jpos/jPOS-EE/pull/195)
+* Reuse balance cache in createBalanceCache's getBalance [PR202](https://github.com/jpos/jPOS-EE/pull/202)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
