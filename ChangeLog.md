@@ -46,6 +46,7 @@
 * Sort out compatibility issues with Microsoft SQL Server regarding max field lengths. [PR191](https://github.com/jpos/jPOS-EE/pull/191)
 * Add github workflow. [PR195](https://github.com/jpos/jPOS-EE/pull/195)
 * Reuse balance cache in createBalanceCache's getBalance [PR202](https://github.com/jpos/jPOS-EE/pull/202)
+* Status: use the 'Environment' class to get the Monitor properties [PR203](https://github.com/jpos/jPOS-EE/pull/203)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
