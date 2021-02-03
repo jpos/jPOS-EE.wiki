@@ -47,6 +47,8 @@
 * Add github workflow. [PR195](https://github.com/jpos/jPOS-EE/pull/195)
 * Reuse balance cache in createBalanceCache's getBalance [PR202](https://github.com/jpos/jPOS-EE/pull/202)
 * Status: use the 'Environment' class to get the Monitor properties [PR203](https://github.com/jpos/jPOS-EE/pull/203)
+* Added SeqNoMgr.get methods [d957b09e](https://github.com/jpos/jPOS-EE/commit/d957b09eedb5bc4593826f3fc29c152941f68942)
+* QRest.SendResponse - add ability to override mapper [fc415a64](https://github.com/jpos/jPOS-EE/commit/fc415a64)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
