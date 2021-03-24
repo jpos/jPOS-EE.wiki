@@ -51,6 +51,7 @@
 * QRest.SendResponse - add ability to override mapper [fc415a64](https://github.com/jpos/jPOS-EE/commit/fc415a64)
 * SysLog.detail and trace, use 'string' instead of 'text' [3d867058](https://github.com/jpos/jPOS-EE/commit/3d867058a59b0baefa072b89114245a6ef9cbe03)
 * Jetty: externalize keystore password configuration. [PR207](https://github.com/jpos/jPOS-EE/pull/207)
+* HttpQuery: handle response 204 (no content) [PR209][https://github.com/jpos/jPOS-EE/pull/209)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
