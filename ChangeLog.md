@@ -52,6 +52,7 @@
 * SysLog.detail and trace, use 'string' instead of 'text' [3d867058](https://github.com/jpos/jPOS-EE/commit/3d867058a59b0baefa072b89114245a6ef9cbe03)
 * Jetty: externalize keystore password configuration. [PR207](https://github.com/jpos/jPOS-EE/pull/207)
 * HttpQuery: handle response 204 (no content) [PR209][https://github.com/jpos/jPOS-EE/pull/209)
+* Status: add method overloads that accept the status group name as argument [PR210](https://github.com/jpos/jPOS-EE/pull/210)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
