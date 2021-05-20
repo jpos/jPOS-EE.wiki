@@ -53,7 +53,8 @@
 * Jetty: externalize keystore password configuration. [PR207](https://github.com/jpos/jPOS-EE/pull/207)
 * HttpQuery: handle response 204 (no content) [PR209][https://github.com/jpos/jPOS-EE/pull/209)
 * Status: add method overloads that accept the status group name as argument [PR210](https://github.com/jpos/jPOS-EE/pull/210)
-* HttpQuery: add hability to configure HTTP version [PR201](https://github.com/jpos/jPOS-EE/pull/213)
+* HttpQuery: add hability to configure HTTP version [PR213](https://github.com/jpos/jPOS-EE/pull/213)
+* MiniGL GLTransaction simplify method  [PR214](https://github.com/jpos/jPOS-EE/pull/214)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
