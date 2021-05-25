@@ -55,6 +55,7 @@
 * Status: add method overloads that accept the status group name as argument [PR210](https://github.com/jpos/jPOS-EE/pull/210)
 * HttpQuery: add hability to configure HTTP version [PR213](https://github.com/jpos/jPOS-EE/pull/213)
 * MiniGL GLTransaction simplify method  [PR214](https://github.com/jpos/jPOS-EE/pull/214)
+* GLSession addJournal() [PR215](https://github.com/jpos/jPOS-EE/pull/215)
 
 ### jPOS-EE 2.2.6 released 2019-06-16
 
