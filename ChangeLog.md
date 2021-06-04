@@ -1,5 +1,7 @@
 ### jPOS-EE 2.2.8-SNAPSHOT
 
+* Upgrade Hibernate to 5.5.0.Final [61949713](https://github.com/jpos/jPOS-EE/commit/61949713)
+
 ### jPOS-EE 2.2.7 released 2021-06-04
 
 * Run tests against all recent Java versions and migrate tests to junit5 [PR108](https://github.com/jpos/jPOS-EE/pull/108)
