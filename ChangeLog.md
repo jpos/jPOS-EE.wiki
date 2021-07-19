@@ -4,6 +4,7 @@
 * Upgrade Gradle to 6.8.2 and `maven-publish` plugin [35b02548](https://github.com/jpos/jPOS-EE/commit/35b02548)
 * Disable DB.createSchema by default [PR217](https://github.com/jpos/jPOS-EE/pull/217)
 * GLSession.getMinBalance, getMaxBalance [PR218](https://github.com/jpos/jPOS-EE/pull/218)
+* Upgrade Hibernate to 5.5.4.Final [0756f3a1](https://github.com/jpos/jPOS-EE/commit/0756f3a1)
 
 
 ### jPOS-EE 2.2.7 released 2021-06-04
