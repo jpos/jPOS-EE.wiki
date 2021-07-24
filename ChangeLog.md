@@ -5,7 +5,7 @@
 * Disable DB.createSchema by default [PR217](https://github.com/jpos/jPOS-EE/pull/217)
 * GLSession.getMinBalance, getMaxBalance [PR218](https://github.com/jpos/jPOS-EE/pull/218)
 * Upgrade Hibernate to 5.5.4.Final [0756f3a1](https://github.com/jpos/jPOS-EE/commit/0756f3a1)
-
+* Status: Use source column to relate syslog events [PR221](https://github.com/jpos/jPOS-EE/pull/221)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
