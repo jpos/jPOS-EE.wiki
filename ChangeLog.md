@@ -6,6 +6,7 @@
 * GLSession.getMinBalance, getMaxBalance [PR218](https://github.com/jpos/jPOS-EE/pull/218)
 * Upgrade Hibernate to 5.5.4.Final [0756f3a1](https://github.com/jpos/jPOS-EE/commit/0756f3a1)
 * Status: Use source column to relate syslog events [PR221](https://github.com/jpos/jPOS-EE/pull/221)
+* Add getAffectedLayers helper [PR224](https://github.com/jpos/jPOS-EE/pull/224)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
