@@ -9,6 +9,7 @@
 * Add getAffectedLayers helper [PR224](https://github.com/jpos/jPOS-EE/pull/224)
 * Upgrade Jodatime to 2.10.12 [c0fbf7f5](https://github.com/jpos/jPOS-EE/commit/c0fbf7f5)
 * Status: Use source column to relate syslog events [PR221](https://github.com/jpos/jPOS-EE/pull/221)
+* Upgrade Netty to 4.1.69.Final [c6ca9040](https://github.com/jpos/jPOS-EE/commit/c6ca9040)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
