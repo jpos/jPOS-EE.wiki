@@ -11,6 +11,7 @@
 * Status: Use source column to relate syslog events [PR221](https://github.com/jpos/jPOS-EE/pull/221)
 * Upgrade Netty to 4.1.69.Final [c6ca9040](https://github.com/jpos/jPOS-EE/commit/c6ca9040)
 * Avoid NPE on createBalanceCache [PR232](https://github.com/jpos/jPOS-EE/pull/232)
+* Add TxnId.create Instant support [7cf42e47](https://github.com/jpos/jPOS-EE/commit/7cf42e47)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
