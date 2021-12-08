@@ -13,6 +13,7 @@
 * Avoid NPE on createBalanceCache [PR232](https://github.com/jpos/jPOS-EE/pull/232)
 * Add TxnId.create Instant support [7cf42e47](https://github.com/jpos/jPOS-EE/commit/7cf42e47)
 * New 'cmf' module [PR234](https://github.com/jpos/jPOS-EE/pull/234)
+* Bump JDOM to 2.0.6.1 - fixes CVE-2021-33813 [78c4fd6c](https://github.com/jpos/jPOS/commit/78c4fd6cb)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
