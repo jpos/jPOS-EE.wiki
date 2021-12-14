@@ -15,6 +15,7 @@
 * New 'cmf' module [PR234](https://github.com/jpos/jPOS-EE/pull/234)
 * Bump JDOM to 2.0.6.1 - fixes CVE-2021-33813 [78c4fd6c](https://github.com/jpos/jPOS/commit/78c4fd6cb)
 * Upgrade Logback to 1.2.8 [fadf47ba](https://github.com/jpos/jPOS-EE/commit/fadf47ba)
+* Upgrade ElasticSearch to 7.16.1 [PR235](https://github.com/jpos/jPOS-EE/pull/235)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
