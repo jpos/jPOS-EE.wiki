@@ -1,4 +1,6 @@
-### jPOS-EE 2.2.8-SNAPSHOT
+### jPOS-EE 2.2.9-SNAPSHOT
+
+### jPOS-EE 2.2.8 released 2022-02-02 
 
 * Upgrade Hibernate to 5.5.0.Final [61949713](https://github.com/jpos/jPOS-EE/commit/61949713)
 * Upgrade Gradle to 6.8.2 and `maven-publish` plugin [35b02548](https://github.com/jpos/jPOS-EE/commit/35b02548)
