@@ -1,5 +1,15 @@
 ### jPOS-EE 2.2.9-SNAPSHOT
 
+- Security related dependency updates [PR240](https://github.com/jpos/jPOS-EE/pull/240)
+
+    jettyVersion = '9.4.44.v20210927'
+    guavaVersion = '31.0.1-jre'
+    jacksonVersion = '2.10.5.1'
+    nettyVersion = '4.1.73.Final'
+    httpAsyncClientVersion = '4.1.5'
+    mysqlJDBCVersion = '8.0.28'
+
+
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
 * Upgrade Hibernate to 5.5.0.Final [61949713](https://github.com/jpos/jPOS-EE/commit/61949713)
