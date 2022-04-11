@@ -10,6 +10,7 @@
     mysqlJDBCVersion = '8.0.28'
 
 - Q2Info handles /q2/mux/{muxname}/connected returning HTTP 503 if not connected [PR242](https://github.com/jpos/jPOS-EE/pull/242)
+- New QRest ExtractFormParams participant [e16df881](https://github.com/jpos/jPOS-EE/commit/e16df881)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
