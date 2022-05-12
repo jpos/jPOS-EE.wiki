@@ -11,6 +11,7 @@
 
 - Q2Info handles /q2/mux/{muxname}/connected returning HTTP 503 if not connected [PR242](https://github.com/jpos/jPOS-EE/pull/242)
 - New QRest ExtractFormParams participant [1dcea264](https://github.com/jpos/jPOS-EE/commit/1dcea264)
+- Support for Environment to flyway service [PR245](https://github.com/jpos/jPOS-EE/pull/245)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
