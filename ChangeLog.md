@@ -35,6 +35,7 @@
 * QuartJobs autoconfigure [619ba38a](https://github.com/jpos/jPOS-EE/commit/619ba38a206adda0767b6de205d43f091c11c671)
 * Avoid NPE in BLException.getDetailedMessage [PR236](https://github.com/jpos/jPOS-EE/pull/236)
 * upgrade postgres driver to 42.2.13 (CVE-2020-13692) [PR237](https://github.com/jpos/jPOS-EE/pull/237)
+* BinLog FD leak [PR247](https://github.com/jpos/jPOS-EE/pull/247)
 
 ### jPOS-EE 2.2.7 released 2021-06-04
 
