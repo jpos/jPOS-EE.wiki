@@ -13,6 +13,7 @@
 - New QRest ExtractFormParams participant [1dcea264](https://github.com/jpos/jPOS-EE/commit/1dcea264)
 - Support for Environment to flyway service [PR245](https://github.com/jpos/jPOS-EE/pull/245)
 - Use try with resource in Ping [eb7a5984](https://github.com/jpos/jPOS-EE/commit/eb7a5984)
+- Use try with resource to close FileReader [PR255](https://github.com/jpos/jPOS-EE/pull/255)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
