@@ -15,6 +15,7 @@
 - Use try with resource in Ping [eb7a5984](https://github.com/jpos/jPOS-EE/commit/eb7a5984)
 - Use try with resource to close FileReader [PR255](https://github.com/jpos/jPOS-EE/pull/255)
 - CaptureDate - trim millis [PR167](https://github.com/jpos/jcard/pull/167)
+- QRest: Add participant to extract file from POST [PR259](https://github.com/jpos/jPOS-EE/pull/259)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
