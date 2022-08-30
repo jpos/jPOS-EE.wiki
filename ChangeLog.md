@@ -18,6 +18,7 @@
 - QRest: Add participant to extract file from POST [PR259](https://github.com/jpos/jPOS-EE/pull/259)
 - QRest: Add ability to configure max header size [PR261](https://github.com/jpos/jPOS-EE/pull/261)
 - Add sysconfig Environment Provider [PR262](https://github.com/jpos/jPOS-EE/pull/262)
+- Floor GLTransaction.postDate [357b836b](https://github.com/jpos/jPOS-EE/commit/357b836b)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
