@@ -20,6 +20,7 @@
 - Add sysconfig Environment Provider [PR262](https://github.com/jpos/jPOS-EE/pull/262)
 - Floor GLTransaction.postDate [357b836b](https://github.com/jpos/jPOS-EE/commit/357b836b)
 - Upgrade Hibernate to 5.6.11-Final [d656a18b](https://github.com/jpos/jPOS-EE/commit/d656a18b)
+- Add jPOS-EE bom module [784e34a1](https://github.com/jpos/jPOS-EE/commit/784e34a1)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
