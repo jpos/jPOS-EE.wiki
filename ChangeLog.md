@@ -22,6 +22,7 @@
 - Upgrade Hibernate to 5.6.11-Final [d656a18b](https://github.com/jpos/jPOS-EE/commit/d656a18b)
 - Add jPOS-EE bom module [784e34a1](https://github.com/jpos/jPOS-EE/commit/784e34a1)
 - EEUser set defaults to avoid certain bugs when an eeuser boolean column is null [PR263](https://github.com/jpos/jPOS-EE/pull/263)
+- OriginalDataElementsWrapper: support long STAN [PR264](https://github.com/jpos/jPOS-EE/pull/264)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
