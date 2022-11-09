@@ -23,6 +23,7 @@
 - Add jPOS-EE bom module [784e34a1](https://github.com/jpos/jPOS-EE/commit/784e34a1)
 - EEUser set defaults to avoid certain bugs when an eeuser boolean column is null [PR263](https://github.com/jpos/jPOS-EE/pull/263)
 - OriginalDataElementsWrapper: support long STAN [PR264](https://github.com/jpos/jPOS-EE/pull/264)
+- Upgrade logback to 1.4.2 [230766b4](https://github.com/jpos/jPOS-EE/commit/230766b4)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
