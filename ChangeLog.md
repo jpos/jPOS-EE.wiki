@@ -25,6 +25,7 @@
 - OriginalDataElementsWrapper: support long STAN [PR264](https://github.com/jpos/jPOS-EE/pull/264)
 - Upgrade logback to 1.4.2 [230766b4](https://github.com/jpos/jPOS-EE/commit/230766b4)
 - Add QRest CORS support [PR269](https://github.com/jpos/jPOS-EE/pull/269)
+- Add support for '.' on qrest path parameter [PR271](https://github.com/jpos/jPOS-EE/pull/271)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
