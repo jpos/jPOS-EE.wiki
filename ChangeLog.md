@@ -27,6 +27,7 @@
 - Add QRest CORS support [PR269](https://github.com/jpos/jPOS-EE/pull/269)
 - Add support for '.' on qrest path parameter [PR271](https://github.com/jpos/jPOS-EE/pull/271)
 - TestRunner Wait for all session workers to finish [PR275](https://github.com/jpos/jPOS-EE/pull/275)
+- TagsConverter: correctly handle null values [PR277](https://github.com/jpos/jPOS-EE/pull/277)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
