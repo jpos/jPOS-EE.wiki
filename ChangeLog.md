@@ -28,6 +28,7 @@
 - Add support for '.' on qrest path parameter [PR271](https://github.com/jpos/jPOS-EE/pull/271)
 - TestRunner Wait for all session workers to finish [PR275](https://github.com/jpos/jPOS-EE/pull/275)
 - TagsConverter: correctly handle null values [PR277](https://github.com/jpos/jPOS-EE/pull/277)
+- Upgrade Jetty to 9.4.50 [e387d16a](https://github.com/jpos/jPOS-EE/commit/e387d16a)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
