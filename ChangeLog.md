@@ -30,6 +30,7 @@
 - TagsConverter: correctly handle null values [PR277](https://github.com/jpos/jPOS-EE/pull/277)
 - Upgrade Jetty to 9.4.50 [e387d16a](https://github.com/jpos/jPOS-EE/commit/e387d16a)
 - Upgrade jPOS to 2.1.9 series [PR278](https://github.com/jpos/jPOS-EE/pull/278)
+- DBManager Refactor in createCriteriaQuery to avoid npe and duplicate results [PR281](https://github.com/jpos/jPOS-EE/pull/281)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
