@@ -31,6 +31,7 @@
 - Upgrade Jetty to 9.4.50 [e387d16a](https://github.com/jpos/jPOS-EE/commit/e387d16a)
 - Upgrade jPOS to 2.1.9 series [PR278](https://github.com/jpos/jPOS-EE/pull/278)
 - DBManager Refactor in createCriteriaQuery to avoid npe and duplicate results [PR281](https://github.com/jpos/jPOS-EE/pull/281)
+- SysConfig disable caching [87012c30](https://github.com/jpos/jPOS-EE/commit/87012c307e8218b49bb31ea52e9f4773fe54436c)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
