@@ -1,5 +1,7 @@
 ### jPOS-EE 2.2.10-SNAPSHOT
 
+- Http/query: support DELETE and PATCH [PR294](https://github.com/jpos/jPOS-EE/pull/294)
+
 ### jPOS-EE 2.2.9 -- released 2023-12-23
 
 - Security related dependency updates [PR240](https://github.com/jpos/jPOS-EE/pull/240)
