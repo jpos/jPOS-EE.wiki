@@ -36,6 +36,7 @@
 - DBManager Refactor in createCriteriaQuery to avoid npe and duplicate results [PR281](https://github.com/jpos/jPOS-EE/pull/281)
 - SysConfig disable caching [87012c30](https://github.com/jpos/jPOS-EE/commit/87012c307e8218b49bb31ea52e9f4773fe54436c)
 - Refactor Additional Amounts [PR285](https://github.com/jpos/jPOS-EE/pull/285)
+- Upgrade Groovy to 3.0.20 [PR293](https://github.com/jpos/jPOS-EE/pull/293)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
