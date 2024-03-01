@@ -38,6 +38,7 @@
 - Refactor Additional Amounts [PR285](https://github.com/jpos/jPOS-EE/pull/285)
 - Upgrade Groovy to 3.0.20 [PR293](https://github.com/jpos/jPOS-EE/pull/293)
 - Upgrade Jetty to 9.4.53.v20231009 [PR295](https://github.com/jpos/jPOS-EE/pull/295/files)
+- Upgrade reference to JLine in Groovy module [PR297](https://github.com/jpos/jPOS-EE/pull/297)
 
 ### jPOS-EE 2.2.8 released 2022-02-02 
 
