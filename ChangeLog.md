@@ -1,3 +1,7 @@
+### jPOS-EE 3.0.0-SNAPSHOT
+
+- BinLog gets 'queue' feature [14a84ca9](https://github.com/jpos/jPOS-EE/commit/14a84ca99)
+
 ### jPOS-EE 2.2.10-SNAPSHOT
 
 - Http/query: support DELETE and PATCH [PR294](https://github.com/jpos/jPOS-EE/pull/294)
