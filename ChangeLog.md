@@ -1,10 +1,12 @@
 ### jPOS-EE 3.0.0-SNAPSHOT
 
 - BinLog gets 'queue' feature [14a84ca9](https://github.com/jpos/jPOS-EE/commit/14a84ca99)
+- Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
 
 ### jPOS-EE 2.2.10-SNAPSHOT
 
 - Http/query: support DELETE and PATCH [PR294](https://github.com/jpos/jPOS-EE/pull/294)
+- Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
 
 ### jPOS-EE 2.2.9 -- released 2023-12-23
 
