@@ -2,6 +2,7 @@
 
 - BinLog gets 'queue' feature [14a84ca9](https://github.com/jpos/jPOS-EE/commit/14a84ca99)
 - Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
+- Upgraded dependencies to address assorted minor CVEs [PR303](https://github.com/jpos/jPOS-EE/pull/303)
 
 ### jPOS-EE 2.2.10-SNAPSHOT
 
