@@ -9,6 +9,7 @@
 - Http/query: support DELETE and PATCH [PR294](https://github.com/jpos/jPOS-EE/pull/294)
 - Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
 - QRest: add support for response headers [PR302](https://github.com/jpos/jPOS-EE/pull/302)
+- Add RUNJOB CLI command [ef1dc0af](https://github.com/jpos/jPOS-EE/commit/ef1dc0afd)
 
 ### jPOS-EE 2.2.9 -- released 2023-12-23
 
