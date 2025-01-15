@@ -1,4 +1,6 @@
-### jPOS-EE 3.0.0-SNAPSHOT
+### jPOS-EE 3.0.1-SNAPSHOT
+
+### jPOS-EE 3.0.0 -- released 2025-01-15
 
 - BinLog gets 'queue' feature [14a84ca9](https://github.com/jpos/jPOS-EE/commit/14a84ca99)
 - Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
