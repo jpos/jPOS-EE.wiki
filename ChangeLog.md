@@ -13,6 +13,8 @@
 - QRest: add support for response headers [PR302](https://github.com/jpos/jPOS-EE/pull/302)
 - Add RUNJOB CLI command [ef1dc0af](https://github.com/jpos/jPOS-EE/commit/ef1dc0afd)
 - TxnId graduated to jPOS [f9e03abe](https://github.com/jpos/jPOS-EE/commit/f9e03abee)
+- dbsupport: add TxnIdGenerator [d1700540](https://github.com/jpos/jPOS-EE/commit/d17005402)
+
 
 ### jPOS-EE 2.2.9 -- released 2023-12-23
 
