@@ -9,7 +9,10 @@
 - Upgraded dependencies to address assorted minor CVEs [PR303](https://github.com/jpos/jPOS-EE/pull/303)
 - SysLog now users TxnIdGenerator [PR328](https://github.com/jpos/jPOS-EE/pull/328)
 
-### jPOS-EE 2.2.10-SNAPSHOT
+
+### jPOS-EE 2.2.11-SNAPSHOT
+
+### jPOS-EE 2.2.10 - released 2025-04-09
 
 - Http/query: support DELETE and PATCH [PR294](https://github.com/jpos/jPOS-EE/pull/294)
 - Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
