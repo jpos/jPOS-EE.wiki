@@ -9,8 +9,8 @@
 - Upgraded dependencies to address assorted minor CVEs [PR303](https://github.com/jpos/jPOS-EE/pull/303)
 - SysLog now users TxnIdGenerator [PR328](https://github.com/jpos/jPOS-EE/pull/328)
 
-
 ### jPOS-EE 2.2.11-SNAPSHOT
+- Upgrade Groovy to 3.0.25 [ccd9db50](https://github.com/jpos/jPOS-EE/commit/ccd9db50253ab1b73a71c67621a4975787c2578b)
 
 ### jPOS-EE 2.2.10 - released 2025-04-09
 
