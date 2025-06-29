@@ -8,6 +8,7 @@
 - Add SysConfigManager.getBigDecimal [48de2cdd](https://github.com/jpos/jPOS-EE/commit/48de2cddd)
 - Upgraded dependencies to address assorted minor CVEs [PR303](https://github.com/jpos/jPOS-EE/pull/303)
 - SysLog now users TxnIdGenerator [PR328](https://github.com/jpos/jPOS-EE/pull/328)
+- Add qrest-crud module [ece4329d](https://github.com/jpos/jPOS-EE/commit/ece4329d2)
 
 ### jPOS-EE 2.2.11-SNAPSHOT
 - Upgrade Groovy to 3.0.25 [ccd9db50](https://github.com/jpos/jPOS-EE/commit/ccd9db50253ab1b73a71c67621a4975787c2578b)
