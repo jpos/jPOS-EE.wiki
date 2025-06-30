@@ -1,6 +1,7 @@
 ### jPOS-EE 3.0.1-SNAPSHOT
 
 - Use TxnIdGenerator instead of native sequencers [PR330](https://github.com/jpos/jPOS-EE/pull/330)
+- Bump up netty version to 4.2.2 [PR331](https://github.com/jpos/jPOS-EE/pull/331)
 
 ### jPOS-EE 3.0.0 -- released 2025-01-15
 
