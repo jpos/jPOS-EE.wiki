@@ -14,6 +14,7 @@
 
 ### jPOS-EE 2.2.11-SNAPSHOT
 - Upgrade Groovy to 3.0.25 [ccd9db50](https://github.com/jpos/jPOS-EE/commit/ccd9db50253ab1b73a71c67621a4975787c2578b)
+- Add CryptoService REKEYALL CLI command [fa5b2ef7](https://github.com/jpos/jPOS-EE/commit/fa5b2ef72)
 
 ### jPOS-EE 2.2.10 - released 2025-04-09
 
