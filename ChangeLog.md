@@ -3,6 +3,7 @@
 - Use TxnIdGenerator instead of native sequencers [PR330](https://github.com/jpos/jPOS-EE/pull/330)
 - Bump up netty version to 4.2.2 [PR331](https://github.com/jpos/jPOS-EE/pull/331)
 - SysConfigCryptoServiceKeyStoreProvider moved to cryptoservice-sysconfig module [0dfeadb9](https://github.com/jpos/jPOS-EE/commit/0dfeadb90)
+- Support file-based JSON schema loading in ValidateParams [PR340](https://github.com/jpos/jPOS-EE/pull/340) 
 
 ### jPOS-EE 3.0.0 -- released 2025-01-15
 
