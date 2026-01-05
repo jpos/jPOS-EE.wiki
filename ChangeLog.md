@@ -5,6 +5,7 @@
 - SysConfigCryptoServiceKeyStoreProvider moved to cryptoservice-sysconfig module [0dfeadb9](https://github.com/jpos/jPOS-EE/commit/0dfeadb90)
 - Support file-based JSON schema loading in ValidateParams [PR340](https://github.com/jpos/jPOS-EE/pull/340) 
 - add optional 'init' method to CryptoServiceKeyStoreProvider [67bcd9dd](https://github.com/jpos/jPOS-EE/commit/67bcd9dd5)
+- new module 'kafkaservice' [73b05ef9](https://github.com/jpos/jPOS-EE/commit/73b05ef90)
 
 ### jPOS-EE 3.0.0 -- released 2025-01-15
 
