@@ -6,6 +6,7 @@
 - Support file-based JSON schema loading in ValidateParams [PR340](https://github.com/jpos/jPOS-EE/pull/340) 
 - add optional 'init' method to CryptoServiceKeyStoreProvider [67bcd9dd](https://github.com/jpos/jPOS-EE/commit/67bcd9dd5)
 - new module 'kafkaservice' [73b05ef9](https://github.com/jpos/jPOS-EE/commit/73b05ef90)
+- QRest add WebSockets support [6fd15911](https://github.com/jpos/jPOS-EE/commit/6fd159110)
 
 ### jPOS-EE 3.0.0 -- released 2025-01-15
 
