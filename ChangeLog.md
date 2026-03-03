@@ -9,6 +9,7 @@
 - QRest add WebSockets support [6fd15911](https://github.com/jpos/jPOS-EE/commit/6fd159110)
 - QRest add ExtractFormParams participant [3a1008dd](https://github.com/jpos/jPOS-EE/commit/3a1008dd6)
 - Add ParamBinder: declarative HTTP parameter binding for QRest participants [2c8e2603](https://github.com/jpos/jPOS-EE/commit/2c8e2603b8d8380a22aa28dce76a70f3bbe94704)
+-  Implemented enabled handling for QRest routes [6c86daaa](https://github.com/jpos/jPOS-EE/commit/6c86daaaf)
 
 
 ### jPOS-EE 3.0.0 -- released 2025-01-15
