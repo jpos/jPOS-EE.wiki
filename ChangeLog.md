@@ -1,5 +1,10 @@
 ### jPOS-EE 3.0.2-SNAPSHOT
 
+- Upgrade to Java 26 and Gradle 9.4.1 [PR350](https://github.com/jpos/jPOS-EE/pull/350)
+- BinLog improvements: bounded FileLock acquisition (5s timeout), single-read record fetch, condition-based `hasNext()` wait replacing busy-loop [PR349](https://github.com/jpos/jPOS-EE/pull/349)
+- Bump logback to 1.5.28 [PR345](https://github.com/jpos/jPOS-EE/pull/345)
+
+
 ### jPOS-EE 3.0.1 -- released 2026-03-11
 
 - Use TxnIdGenerator instead of native sequencers [PR330](https://github.com/jpos/jPOS-EE/pull/330)
