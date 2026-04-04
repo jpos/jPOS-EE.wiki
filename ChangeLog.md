@@ -1,5 +1,6 @@
 ### jPOS-EE 3.0.2-SNAPSHOT
 
+- Bump netty 4.1.131→4.1.132, hibernate 6.6.17→6.6.18, agroal 2.3→2.7.1 [PR352](https://github.com/jpos/jPOS-EE/pull/352)
 - Upgrade to Java 26 and Gradle 9.4.1 [PR350](https://github.com/jpos/jPOS-EE/pull/350)
 - BinLog improvements: bounded FileLock acquisition (5s timeout), single-read record fetch, condition-based `hasNext()` wait replacing busy-loop [PR349](https://github.com/jpos/jPOS-EE/pull/349)
 - Bump logback to 1.5.28 [PR345](https://github.com/jpos/jPOS-EE/pull/345)
