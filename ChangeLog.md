@@ -1,5 +1,6 @@
 ### jPOS-EE 3.0.2-SNAPSHOT
 
+- Bump low-risk dependencies: `jackson-databind` 2.21.2, `jetty` 12.1.8, `rest-assured` 5.5.7, `junit-jupiter` 5.11.4, `junit-platform-launcher` 1.11.4 [PR354](https://github.com/jpos/jPOS-EE/pull/354)
 - Upgrade Netty to 4.2.12.Final [PR353](https://github.com/jpos/jPOS-EE/pull/353)
 - Bump hibernate 6.6.17→6.6.18, agroal 2.3→2.7.1 [PR352](https://github.com/jpos/jPOS-EE/pull/352)
 - Upgrade to Java 26 and Gradle 9.4.1 [PR350](https://github.com/jpos/jPOS-EE/pull/350)
