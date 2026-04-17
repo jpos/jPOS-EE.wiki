@@ -1,5 +1,6 @@
 ### jPOS-EE 3.0.2-SNAPSHOT
 
+- Bump Agroal from 2.7.1 to 2.8.1, validate Agroal explicitly through PostgreSQL-backed `seqno` and MiniGL tests, default MiniGL tests to PostgreSQL, and fix Postgres quoting for `txn."postDate"` in MiniGL [PR362](https://github.com/jpos/jPOS-EE/pull/362)
 - Upgrade Guava from 33.5.0-jre to 33.6.0-jre and AWS Payment Cryptography SDK from 2.42.33 to 2.42.35; align `modules/eeresttest` with the version-catalog Guava dependency [PR360](https://github.com/jpos/jPOS-EE/pull/360)
 - Bump AWS Payment Cryptography SDK to 2.42.33 and Ehcache to 3.12.0 [PR357](https://github.com/jpos/jPOS-EE/pull/357)
 - Bump `hibernate-core` and `hibernate-tools-orm` to 6.6.47.Final [PR355](https://github.com/jpos/jPOS-EE/pull/355)
