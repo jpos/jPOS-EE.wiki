@@ -1,5 +1,6 @@
 ### jPOS-EE 3.0.2-SNAPSHOT
 
+- Upgrade Guava from 33.5.0-jre to 33.6.0-jre and AWS Payment Cryptography SDK from 2.42.33 to 2.42.35; align `modules/eeresttest` with the version-catalog Guava dependency [PR360](https://github.com/jpos/jPOS-EE/pull/360)
 - Bump AWS Payment Cryptography SDK to 2.42.33 and Ehcache to 3.12.0 [PR357](https://github.com/jpos/jPOS-EE/pull/357)
 - Bump `hibernate-core` and `hibernate-tools-orm` to 6.6.47.Final [PR355](https://github.com/jpos/jPOS-EE/pull/355)
 - Bump low-risk dependencies: `jackson-databind` 2.21.2, `jetty` 12.1.8, `rest-assured` 5.5.7, `junit-jupiter` 5.11.4, `junit-platform-launcher` 1.11.4 [PR354](https://github.com/jpos/jPOS-EE/pull/354)
