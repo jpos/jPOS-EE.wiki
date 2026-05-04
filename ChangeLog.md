@@ -10,6 +10,7 @@
 - Upgrade to Java 26 and Gradle 9.4.1 [PR350](https://github.com/jpos/jPOS-EE/pull/350)
 - BinLog improvements: bounded FileLock acquisition (5s timeout), single-read record fetch, condition-based `hasNext()` wait replacing busy-loop [PR349](https://github.com/jpos/jPOS-EE/pull/349)
 - Bump logback to 1.5.28 [PR345](https://github.com/jpos/jPOS-EE/pull/345)
+- Harden QRest `SendResponse` request release handling and add tests for already-released or missing HTTP requests [PR369](https://github.com/jpos/jPOS-EE/pull/369)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
