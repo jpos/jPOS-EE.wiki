@@ -12,6 +12,7 @@
 - Bump logback to 1.5.28 [PR345](https://github.com/jpos/jPOS-EE/pull/345)
 - Harden QRest `SendResponse` request release handling and add tests for already-released or missing HTTP requests [PR369](https://github.com/jpos/jPOS-EE/pull/369)
 - Upgrade Jackson to 2.21.3, JDBC drivers, Agroal, HttpClient, JGroups, AWS SDK payment cryptography modules, and Gradle dependency plugins [PR370](https://github.com/jpos/jPOS-EE/pull/370)
+- Emit structured QRest access audit events with session-scoped trace IDs [fbf9f343e](https://github.com/jpos/jPOS-EE/commit/fbf9f343e655595e71bddeaf4a95103ded1c4f05)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
