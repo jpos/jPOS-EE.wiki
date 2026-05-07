@@ -14,6 +14,7 @@
 - Upgrade Jackson to 2.21.3, JDBC drivers, Agroal, HttpClient, JGroups, AWS SDK payment cryptography modules, and Gradle dependency plugins [PR370](https://github.com/jpos/jPOS-EE/pull/370)
 - Emit structured QRest access audit events with session-scoped trace IDs [fbf9f343e](https://github.com/jpos/jPOS-EE/commit/fbf9f343e655595e71bddeaf4a95103ded1c4f05)
 - Add QRest HTTP server Micrometer metrics [26a53abc5](https://github.com/jpos/jPOS-EE/commit/26a53abc566c37f75b2316737bb130aed196de3f)
+- Add QRest WebSocket Micrometer metrics for connections, frames, sizes, errors, and queued messages [cdae993f5](https://github.com/jpos/jPOS-EE/commit/cdae993f52d98a875aa791789229a1875e09d722)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
