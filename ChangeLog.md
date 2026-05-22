@@ -17,6 +17,7 @@
 - Add QRest WebSocket Micrometer metrics for connections, frames, sizes, errors, and queued messages [cdae993f5](https://github.com/jpos/jPOS-EE/commit/cdae993f52d98a875aa791789229a1875e09d722)
 - Upgrade Groovy to 4.0.32 to support Java 26 classfiles during runtime Groovy compilation [PR374](https://github.com/jpos/jPOS-EE/pull/374)
 - Include Flyway command and database identifier in db-flyway log output for multi-tenant deployments [126676cd1](https://github.com/jpos/jPOS-EE/commit/126676cd1f85bdea4f9df31210e5035108f893f6)
+- Upgrade Gradle wrapper, SLF4J, Netty, Hibernate 6.6.x, Agroal, Jetty, Kafka, AWS SDK, RestAssured, and JUnit [PR376](https://github.com/jpos/jPOS-EE/pull/376)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
