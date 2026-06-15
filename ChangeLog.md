@@ -22,6 +22,7 @@
 - Add CryptoService AAD support with AES-GCM authenticated encryption [360322084](https://github.com/jpos/jPOS-EE/commit/360322084135973c6ed0d5c071126b90b9226ca8)
 - Upgrade Logback to 1.5.34, Jackson to 2.22.0, Netty to 4.2.15.Final, Jetty to 12.1.10, and AWS SDK to 2.46.4 [PR381](https://github.com/jpos/jPOS-EE/pull/381)
 - Add Micrometer metrics instrumentation to the SAF module [PR382](https://github.com/jpos/jPOS-EE/pull/382)
+- Upgrade Hibernate to 6.6.53.Final, Hibernate Tools to 6.6.52.Final, Agroal to 3.2, and AWS SDK to 2.46.10 [PR383](https://github.com/jpos/jPOS-EE/pull/383)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
