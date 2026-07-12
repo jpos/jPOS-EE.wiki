@@ -25,6 +25,7 @@
 - Upgrade Hibernate to 6.6.53.Final, Hibernate Tools to 6.6.52.Final, Agroal to 3.2, and AWS SDK to 2.46.10 [PR383](https://github.com/jpos/jPOS-EE/pull/383)
 - Allow Flyway CLI and QBean migrations to target DB config modifiers and custom history tables [PR384](https://github.com/jpos/jPOS-EE/pull/384)
 - Upgrade Logback to 1.5.37, Agroal to 3.2.1, Kafka to 4.3.1, JGroups to 5.5.6.Final, AWS SDK to 2.46.17, and Gradlex extra-java-module-info to 1.14.2 [PR386](https://github.com/jpos/jPOS-EE/pull/386)
+- Harden QRest WebSocket upgrades with same-origin Origin checks and configurable allowlists [PR389](https://github.com/jpos/jPOS-EE/pull/389)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
