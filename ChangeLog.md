@@ -26,6 +26,7 @@
 - Allow Flyway CLI and QBean migrations to target DB config modifiers and custom history tables [PR384](https://github.com/jpos/jPOS-EE/pull/384)
 - Upgrade Logback to 1.5.37, Agroal to 3.2.1, Kafka to 4.3.1, JGroups to 5.5.6.Final, AWS SDK to 2.46.17, and Gradlex extra-java-module-info to 1.14.2 [PR386](https://github.com/jpos/jPOS-EE/pull/386)
 - Harden QRest WebSocket upgrades with same-origin Origin checks and configurable allowlists [PR389](https://github.com/jpos/jPOS-EE/pull/389)
+- Upgrade Netty to 4.2.16.Final, Jackson databind to 2.22.1, and Logback Classic to 1.5.38 [b27f6d088](https://github.com/jpos/jPOS-EE/commit/b27f6d088467f02412a8682e897d7698f34bdeaf)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
