@@ -29,6 +29,7 @@
 - Upgrade Netty to 4.2.16.Final, Jackson databind to 2.22.1, and Logback Classic to 1.5.38 [b27f6d088](https://github.com/jpos/jPOS-EE/commit/b27f6d088467f02412a8682e897d7698f34bdeaf)
 - Upgrade Logback, Agroal, JGroups, Kafka, AWS SDK, REST Assured, JUnit, and Gradle [PR390](https://github.com/jpos/jPOS-EE/pull/390)
 - Resolve QRest access-log client IP from `X-Forwarded-For` behind configured trusted proxies [PR392](https://github.com/jpos/jPOS-EE/pull/392)
+- Add `Duration` transaction-timeout overloads to DB execution helpers [PR393](https://github.com/jpos/jPOS-EE/pull/393)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
