@@ -30,6 +30,7 @@
 - Upgrade Logback, Agroal, JGroups, Kafka, AWS SDK, REST Assured, JUnit, and Gradle [PR390](https://github.com/jpos/jPOS-EE/pull/390)
 - Resolve QRest access-log client IP from `X-Forwarded-For` behind configured trusted proxies [PR392](https://github.com/jpos/jPOS-EE/pull/392)
 - Add `Duration` transaction-timeout overloads to DB execution helpers [PR393](https://github.com/jpos/jPOS-EE/pull/393)
+- Harden QRest Context logging by suppressing HTTP/WebSocket transport values and adding safe `DebugHttpContext` diagnostics [PR394](https://github.com/jpos/jPOS-EE/pull/394)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
