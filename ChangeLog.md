@@ -31,6 +31,7 @@
 - Resolve QRest access-log client IP from `X-Forwarded-For` behind configured trusted proxies [PR392](https://github.com/jpos/jPOS-EE/pull/392)
 - Add `Duration` transaction-timeout overloads to DB execution helpers [PR393](https://github.com/jpos/jPOS-EE/pull/393)
 - Harden QRest Context logging by suppressing HTTP/WebSocket transport values and adding safe `DebugHttpContext` diagnostics [PR394](https://github.com/jpos/jPOS-EE/pull/394)
+- Harden QRest request logging by masking credential and cookie headers [PR396](https://github.com/jpos/jPOS-EE/pull/396)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
