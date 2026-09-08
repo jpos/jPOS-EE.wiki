@@ -37,7 +37,11 @@
 - Upgrade SLF4J to 2.0.19, Logback to 1.6.3, Jackson to 2.22.2, Netty to 4.2.17.Final, FreeMarker to 2.3.35, Guava to 33.7.1-jre, Hibernate ORM/tools to 6.6.56.Final, H2 to 2.5.250, HttpClient to 5.6.4, JGroups to 5.5.7.Final, Jetty to 12.1.13, Groovy to 4.0.33, AWS SDK to 2.54.13, and JUnit to 6.1.3; update forced Commons Codec/Compress versions to 1.22.1/1.28.0 [PR400](https://github.com/jpos/jPOS-EE/pull/400)
 - Preserve the explicit `HTTP_TRUST_ALL_CERTS=true` mode with the newer HttpClient by selecting client-side hostname verification with the existing no-op verifier; normal TLS verification is unchanged [PR400](https://github.com/jpos/jPOS-EE/pull/400)
 
-- **Pending merge — [PR402](https://github.com/jpos/jPOS-EE/pull/402):** QRest exception responses use the fixed HTTP 500 body `Internal Server Error` instead of returning exception messages to clients; exceptions with null messages are also handled safely.
+- Fix QRest pooled HTTP request leaks when queued requests expire or never reach `SendResponse`: detach the body into an independent GC-managed heap snapshot before asynchronous processing and release the original Netty request at ingress. Detached requests remain readable after disconnect; this adds one body copy bounded by `maxContentLength` [PR402](https://github.com/jpos/jPOS-EE/pull/402)
+- Harden QRest `SendResponse` cleanup across response construction, header processing, and sending; release unsent response buffers and preserve request cleanup even if response release fails [PR402](https://github.com/jpos/jPOS-EE/pull/402)
+- Track QRest access state per request and complete logging/metrics once on write completion, disconnect, handler removal, or response timeout; failed writes are no longer recorded as successful responses. Add Context-specific route tagging [PR402](https://github.com/jpos/jPOS-EE/pull/402)
+- Add QRest `request-timeout` in seconds, defaulting to `timeout` (300 seconds by default; zero disables the per-request deadline). Unanswered requests close the connection without a synthetic response; the 60-second Space lease is unchanged, and neither disconnect nor response timeout cancels transaction processing [PR402](https://github.com/jpos/jPOS-EE/pull/402)
+- Return the fixed HTTP 500 body `Internal Server Error` from QRest's exception handler instead of exposing exception messages to clients; handle exceptions with null messages safely [PR402](https://github.com/jpos/jPOS-EE/pull/402)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
