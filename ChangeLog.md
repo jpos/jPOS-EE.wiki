@@ -32,6 +32,10 @@
 - Add `Duration` transaction-timeout overloads to DB execution helpers [PR393](https://github.com/jpos/jPOS-EE/pull/393)
 - Harden QRest Context logging by suppressing HTTP/WebSocket transport values and adding safe `DebugHttpContext` diagnostics [PR394](https://github.com/jpos/jPOS-EE/pull/394)
 - Harden QRest request logging by masking credential and cookie headers [PR396](https://github.com/jpos/jPOS-EE/pull/396)
+- Register QRest `qrest-access` and Client Simulator `clientsim-results` log kinds in the `telemetry` family, and AWS Payment Cryptography `apc-operation` in the `security` family. Rename emitted kinds `saf-warning` to `warn`, CryptoService key registration `security` to `set-key`, and Client Simulator `results` to `clientsim-results`; XML element names and JSONL `kind` values change accordingly. Requires jPOS 3.0.2-SNAPSHOT with the Kind registry (jPOS PR760 or later) [PR398](https://github.com/jpos/jPOS-EE/pull/398)
+- Upgrade Gradle wrapper and SDKMAN pin to 9.7.1 [PR399](https://github.com/jpos/jPOS-EE/pull/399)
+- Upgrade SLF4J to 2.0.19, Logback to 1.6.3, Jackson to 2.22.2, Netty to 4.2.17.Final, FreeMarker to 2.3.35, Guava to 33.7.1-jre, Hibernate ORM/tools to 6.6.56.Final, H2 to 2.5.250, HttpClient to 5.6.4, JGroups to 5.5.7.Final, Jetty to 12.1.13, Groovy to 4.0.33, AWS SDK to 2.54.13, and JUnit to 6.1.3; update forced Commons Codec/Compress versions to 1.22.1/1.28.0 [PR400](https://github.com/jpos/jPOS-EE/pull/400)
+- Preserve the explicit `HTTP_TRUST_ALL_CERTS=true` mode with the newer HttpClient by selecting client-side hostname verification with the existing no-op verifier; normal TLS verification is unchanged [PR400](https://github.com/jpos/jPOS-EE/pull/400)
 
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
