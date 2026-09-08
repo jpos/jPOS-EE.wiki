@@ -37,6 +37,8 @@
 - Upgrade SLF4J to 2.0.19, Logback to 1.6.3, Jackson to 2.22.2, Netty to 4.2.17.Final, FreeMarker to 2.3.35, Guava to 33.7.1-jre, Hibernate ORM/tools to 6.6.56.Final, H2 to 2.5.250, HttpClient to 5.6.4, JGroups to 5.5.7.Final, Jetty to 12.1.13, Groovy to 4.0.33, AWS SDK to 2.54.13, and JUnit to 6.1.3; update forced Commons Codec/Compress versions to 1.22.1/1.28.0 [PR400](https://github.com/jpos/jPOS-EE/pull/400)
 - Preserve the explicit `HTTP_TRUST_ALL_CERTS=true` mode with the newer HttpClient by selecting client-side hostname verification with the existing no-op verifier; normal TLS verification is unchanged [PR400](https://github.com/jpos/jPOS-EE/pull/400)
 
+- **Pending merge — [PR402](https://github.com/jpos/jPOS-EE/pull/402):** QRest exception responses use the fixed HTTP 500 body `Internal Server Error` instead of returning exception messages to clients; exceptions with null messages are also handled safely.
+
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
 
