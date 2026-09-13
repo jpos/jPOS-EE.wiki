@@ -44,6 +44,9 @@
 - Return the fixed HTTP 500 body `Internal Server Error` from QRest's exception handler instead of exposing exception messages to clients; handle exceptions with null messages safely [PR402](https://github.com/jpos/jPOS-EE/pull/402)
 
 
+- Honor `X-Forwarded-Proto` and optional `X-Forwarded-Host` for QRest WebSocket same-origin checks only when the socket peer matches `trusted-proxy-cidrs`, supporting TLS-terminating proxies without an explicit origin allowlist. Untrusted peers cannot influence the comparison through forwarded headers; missing headers retain the corresponding local scheme/Host defaults. Malformed, repeated, or comma-separated values do not qualify for automatic same-origin acceptance; explicit allowlist behavior is unchanged. Trusted proxies must sanitize forwarded headers and validate the public host; the CIDR setting now grants origin-metadata trust as well as access-log attribution [PR404](https://github.com/jpos/jPOS-EE/pull/404)
+
+
 ### jPOS-EE 3.0.1 -- released 2026-03-11
 
 - Use TxnIdGenerator instead of native sequencers [PR330](https://github.com/jpos/jPOS-EE/pull/330)
