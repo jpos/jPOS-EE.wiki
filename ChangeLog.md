@@ -46,6 +46,8 @@
 
 - Honor `X-Forwarded-Proto` and optional `X-Forwarded-Host` for QRest WebSocket same-origin checks only when the socket peer matches `trusted-proxy-cidrs`, supporting TLS-terminating proxies without an explicit origin allowlist. Untrusted peers cannot influence the comparison through forwarded headers; missing headers retain the corresponding local scheme/Host defaults. Malformed, repeated, or comma-separated values do not qualify for automatic same-origin acceptance; explicit allowlist behavior is unchanged. Trusted proxies must sanitize forwarded headers and validate the public host; the CIDR setting now grants origin-metadata trust as well as access-log attribution [PR404](https://github.com/jpos/jPOS-EE/pull/404)
 
+- Fix unintended commits after failed DB transaction helpers: roll back unfinished transactions before closing, including action/commit failures and direct `DB.close()` with pending work. Preserve the original failure and attach cleanup failures as suppressed exceptions; successful explicit commits remain unchanged. Add PostgreSQL/Agroal and cleanup regression coverage [PR406](https://github.com/jpos/jPOS-EE/pull/406) (fixes [#405](https://github.com/jpos/jPOS-EE/issues/405))
+
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
 
