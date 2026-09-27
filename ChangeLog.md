@@ -48,6 +48,8 @@
 
 - Fix unintended commits after failed DB transaction helpers: roll back unfinished transactions before closing, including action/commit failures and direct `DB.close()` with pending work. Preserve the original failure and attach cleanup failures as suppressed exceptions; successful explicit commits remain unchanged. Add PostgreSQL/Agroal and cleanup regression coverage [PR406](https://github.com/jpos/jPOS-EE/pull/406) (fixes [#405](https://github.com/jpos/jPOS-EE/issues/405))
 
+- Upgrade Netty to 4.2.18.Final, Jackson to 2.22.3, H2 to 2.5.252, Hibernate ORM/integrations and Tools to 6.6.58.Final, Logback to 1.6.4, SLF4J to 2.0.20, AWS Payment Cryptography SDK to 2.55.6, and Mockito to 5.24.0 [PR407](https://github.com/jpos/jPOS-EE/pull/407)
+
 
 ### jPOS-EE 3.0.1 -- released 2026-03-11
 
