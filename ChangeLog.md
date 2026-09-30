@@ -1,4 +1,6 @@
-### jPOS-EE 3.0.2-SNAPSHOT
+### jPOS-EE 3.0.3-SNAPSHOT
+
+### jPOS-EE 3.0.2 -- released 2026-09-30
 
 - Bump Agroal from 2.7.1 to 2.8.1, validate Agroal explicitly through PostgreSQL-backed `seqno` and MiniGL tests, default MiniGL tests to PostgreSQL, and fix Postgres quoting for `txn."postDate"` in MiniGL [PR362](https://github.com/jpos/jPOS-EE/pull/362)
 - Upgrade Guava from 33.5.0-jre to 33.6.0-jre and AWS Payment Cryptography SDK from 2.42.33 to 2.42.35; align `modules/eeresttest` with the version-catalog Guava dependency [PR360](https://github.com/jpos/jPOS-EE/pull/360)
