@@ -1,5 +1,7 @@
 ### jPOS-EE 3.0.3-SNAPSHOT
 
+- Harden ReplicatedSpace deserialization with a configurable allowlist and resource limits, require shared-keystore encryption in the shipped UDP stack, and fix JGroups 5 startup compatibility; deprecate ReplicatedSpace and ReplicatedSpaceAdaptor for removal in the next release. The new wire format is incompatible with 3.0.2 nodes, so clusters must be upgraded together and provisioned with a shared keystore [PR408](https://github.com/jpos/jPOS-EE/pull/408)
+
 ### jPOS-EE 3.0.2 -- released 2026-09-30
 
 - Bump Agroal from 2.7.1 to 2.8.1, validate Agroal explicitly through PostgreSQL-backed `seqno` and MiniGL tests, default MiniGL tests to PostgreSQL, and fix Postgres quoting for `txn."postDate"` in MiniGL [PR362](https://github.com/jpos/jPOS-EE/pull/362)
