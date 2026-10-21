@@ -1,5 +1,6 @@
 ### jPOS-EE 3.0.3-SNAPSHOT
 
+- Upgrade the SDKMAN toolchain to Java 27 (`27.0.0.0-amzn`) and Gradle 9.8.2, and update the Gradle wrapper to 9.8.2. [cebec3f56](https://github.com/jpos/jPOS-EE/commit/cebec3f56d953c9f2e1c80d7005385ee6ce2f88f) [f3a89a5a2](https://github.com/jpos/jPOS-EE/commit/f3a89a5a21a336f31fafaf12026bfdd92ae64e96)
 - Harden ReplicatedSpace deserialization with a configurable allowlist and resource limits, require shared-keystore encryption in the shipped UDP stack, and fix JGroups 5 startup compatibility; deprecate ReplicatedSpace and ReplicatedSpaceAdaptor for removal in the next release. The new wire format is incompatible with 3.0.2 nodes, so clusters must be upgraded together and provisioned with a shared keystore [PR408](https://github.com/jpos/jPOS-EE/pull/408)
 
 ### jPOS-EE 3.0.2 -- released 2026-09-30
