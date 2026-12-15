@@ -5,6 +5,7 @@
 - Upgrade Jackson to 2.23.0, Commons Lang to 3.22.0, Logback to 1.6.8, Netty to 4.2.21.Final, PostgreSQL JDBC to 42.7.15, Jetty to 12.1.15, and Kafka to 4.3.2; align the forced Commons Lang and Kafka test-utils versions. [PR412](https://github.com/jpos/jPOS-EE/pull/412)
 - Upgrade Jackson to 2.23.1, Netty to 4.2.22.Final, Jetty to 12.1.16, JAXB API to 4.0.6, and HttpClient to 5.6.6. [PR413](https://github.com/jpos/jPOS-EE/pull/413)
 - Upgrade Hibernate runtime to 6.6.59.Final, Guava to 33.8.0-jre, Agroal to 3.3, AWS Payment Cryptography SDK to 2.61.0, and Kafka and its test-utils to 4.4.0. [PR414](https://github.com/jpos/jPOS-EE/pull/414)
+- Improve BOM generation and downstream dependency coverage for Agroal, JAXB and Bouncy Castle, with published-metadata and versionless-consumer validation. [PR415](https://github.com/jpos/jPOS-EE/pull/415)
 
 ### jPOS-EE 3.0.2 -- released 2026-09-30
 
